@@ -561,7 +561,9 @@ const LpPricingSection = ({ updatePopupTitle }) => {
     return (
         <section className="pricing-section text-center py-5" id='pricing-section'>
             <Container>
-                <h2 className="price-heading mb-4">Budget Friendly Pricing Solutions </h2>
+                <h2 className="price-heading mb-4">Custom Logo & Graphic
+                Design Packages</h2>
+                <p class="choose-service-icon-text">Our premium design packages offer exceptional custom logo and graphic design solutions for small businesses and startups. From unique brand identities to standout visuals, we ensure high-quality results with unlimited revisions, quick turnaround times, and complete satisfaction guaranteed.</p>
 
                 {/* React Bootstrap Tabs with Centered and No Underline */}
                 <Tabs

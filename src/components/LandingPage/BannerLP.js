@@ -1,7 +1,7 @@
 import React, { useState } from "react";
-import webdesignlogo from '../../images/webdesignlogo.svg';
-import bgimg from '../../images/lpbgfinal.png';
-import saleprice from '../../images/saleprice.png';
+import webdesignlogo from '../../images/creativelogo.svg';
+import bgimg from '../../images/creativebanner.webp';
+import saleprice from '../../images/pricebanner.svg';
 import formbg from '../../images/formbglp.png';
 import formbg2 from '../../images/formbglp2.png';
 import bracket from '../../images/bracket.png';
@@ -119,8 +119,8 @@ const Lpbanner = ({ updatePopupTitle }) => {
                                 style={{ marginRight: '10px' }} 
                             /> */}
                             <h1 className="lpbanner-heading">
-                                Web Design <br />
-                                Starts from <span className="lpbanner-price"><img className="saleprice" src={saleprice} alt="199" /></span>
+                            Custom Logo Design   <br />
+                            Starts just <span className="lpbanner-price"><img className="saleprice" src={saleprice} alt="199" /></span>
                             </h1>
                         </div>
 
@@ -143,48 +143,18 @@ const Lpbanner = ({ updatePopupTitle }) => {
                     {/* Right Column */}
                     <div className="col-md-5 lp-right-column"
                         style={{
-                            backgroundImage: `url(${formbg2})`, // Use your background image here
-                            backgroundSize: 'cover', // Cover the entire column
-                            backgroundPosition: 'center', // Center the image
-                            padding: '70px', // Add padding for spacing
-                            borderRadius: '5px', // Optional: rounded corners
-                            // height: '600px', // Ensure the height covers the content
+                            // backgroundImage: `url(${formbg2})`, 
+                            // backgroundSize: 'cover', 
+                            // backgroundPosition: 'center',
+                            padding: '50px', 
+                            borderRadius: '5px', 
+                            
                         }}
                     >
                         <div className="lpbanner-form mx-3 mx-sm-0">
-                            <h3 className="lpbanner-form-title">Get a Website Quote</h3>
-                            <p>Get response from us within 24 hours</p>
-                            {/* <form method="POST" onSubmit={handleSubmit} id="bannerForm">
-                                <input type="text" placeholder="Enter your name" name="name" value={formData.name} onChange={handleChange} className="lpbanner-input" required />
-                                <input type="tel" placeholder="Enter your number" name="phone"  pattern="^\+?\d{10,15}$" title="Phone number should be between 10 and 15 digits, with an optional '+' at the start." value={formData.phone} onChange={handleChange} className="lpbanner-input" required />
-                                <input type="email" placeholder="Enter your email" name="email" value={formData.email} onChange={handleChange} className="lpbanner-input" required />
-                                <textarea placeholder="Message" name="message" className="lpbanner-input lpbanner-textarea"  value={formData.message} onChange={handleChange} required ></textarea>
-                                <button type="submit" className="btn btn-dark lpbanner-submit-btn" disabled={loading}>
-                                    {loading ? (
-                                        <>
-                                            <span className="spinner-border spinner-border-sm me-2" aria-hidden="true"></span>
-                                            <span role="status">Submitting...</span>
-                                        </>
-                                    ) : 'Send Your Query'}
-                                </button>
-                            </form> */}
-
-
-                            {/* <input
-  type="text"
-  placeholder="Enter your name*"
-  name="name"
-  value={formData.name}
-  onChange={handleChange}
-  className="lpbanner-input"
-  required
-  pattern="^[a-zA-Z0-9 ]{1,50}$"
-  maxLength="50"
-  title="Please enter a valid name (letters, numbers, and spaces only, up to 50 characters)."
-/>
-{formData.name && !/^[a-zA-Z0-9 ]{1,50}$/.test(formData.name) && (
-  <div className="error-message">Please enter a valid name (letters, numbers, and spaces only, up to 50 characters).</div>
-)} */}
+                            <h3 className="lpbanner-form-title">Request a Logo Design Quote</h3>
+                            <p>Avail Our 70% Discount Offer for Logo Design</p>
+                        
 
                             <form method="POST" onSubmit={handleSubmit} id="bannerForm" noValidate>
 

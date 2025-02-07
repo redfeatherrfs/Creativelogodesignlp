@@ -1,6 +1,6 @@
 .top-head {
     color: white;
-    background: #ED5E39;
+    background: #75318F;
     padding: 5px 0;
 }
 
@@ -32,7 +32,7 @@
 .top-left .avail-discount-btn {
     background: #ffffff;
     padding: 5px 20px;
-    color: #ED5E39;
+    color: #75318F;
     font-weight: bold;
     border-radius: 2px;
     font-size: 15px;
@@ -127,7 +127,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 
 .lpbanner-btn.btn-dark {
     color: #fff;
-    background-color: #ED5E39;
+    background: linear-gradient(to right, #9053F5, #6327EE);
 }
 
 .lpbanner-btn.btn-outline-light:hover {
@@ -136,7 +136,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 }
 
 .lpbanner-submit-btn:hover {
-    background-color: #ED5E39;
+    background-color: #ff2d65;
     /* Lighter blue color on hover */
     color: #ffffff;
     /* Keep text color white on hover */
@@ -151,7 +151,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 
 
 .lpbanner-form {
-    background: rgb(255 255 255 / 61%);
+    background: rgb(255 255 255 / 87%);
     padding: 30px;
     border-radius: 10px;
     backdrop-filter: blur(10px);
@@ -193,7 +193,7 @@ textarea.lpbanner-input.lpbanner-textarea {
     width: 100%;
     padding: 10px;
     border-radius: 5px;
-    background-color: #ED5E38;
+    background-color: #EE4B76;
     border-style: none;
 }
 
@@ -722,7 +722,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 
 
     .top-head {
-        background: #853101;
+        background: #75318F;
         padding: 5px 0;
         font-size: 10px;
     }
@@ -823,7 +823,7 @@ textarea.lpbanner-input.lpbanner-textarea {
     }
 
     .top-head {
-        background: #853101;
+        background: #75318F;
         padding: 5px 0;
         font-size: 12px;
     }
