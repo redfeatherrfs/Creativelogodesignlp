@@ -242,7 +242,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 .languagelogos {
     overflow: hidden;
     padding: 20px 0;
-    background: #ffffff;
+    /* background: #ffffff; */
     white-space: nowrap;
     position: relative;
 }
@@ -490,7 +490,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 }
 
 .logo-image {
-    max-width: 50%;
+    max-width: 70%;
     height: auto;  /* Set a fixed height for logos */
     object-fit: contain;  /* Maintain aspect ratio while filling the height */
 }
@@ -590,7 +590,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 .cta2-button {
     background-color: white;
     color: #333;
-    padding: 15px 30px;
+    padding: 15px 0px;
     border: none;
     border-radius: 5px;
     font-weight: bold;
@@ -905,7 +905,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 
     .lpbanner {
 
-        background: #853101;
+        background: #75318F;
         background-size: cover;
         background-position: center;
         padding: 50px 0;

@@ -12,15 +12,15 @@ const LpCtaSec2 = () => {
             <div class="row align-items-center">
                 {/* <!-- Column 1: Heading and Text --> */}
                 <div class="col-md-8 text-white">
-                    <h2>Let’s Build Bespoke Web<br/>
-                    Solutions for Your Business</h2>
-                    <p>Drop us a message, and our experts will get back to you shortly</p>
+                    <h2>Let’s Create Something <br/>
+                    Extraordinary!</h2>
+                    <p>We’d love to discuss your project and answer any questions you have. Reach out for a free quote on your logo, graphic design, or website needs.</p>
                 </div>
     
                 {/* <!-- Column 2: Button --> */}
                 <div class="col-md-4 text-center">
                     <a target="_blank" href="https://wa.me/+442030986461">
-                        <button class="cta2-button">Leave A Message</button>
+                        <button class="cta2-button">Request a Free Quote</button>
                     </a>
                 </div>
             </div>

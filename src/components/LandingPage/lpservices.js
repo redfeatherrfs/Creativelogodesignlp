@@ -10,7 +10,7 @@ const WhyChooseService = ({
 <section
   id="choose-service-section" className="py-5"
   
-  style={{ backgroundColor: "#EE633F" }}
+  style={{  background: "linear-gradient(to bottom, #CE417A, #77318F)" }}
 >
 
 

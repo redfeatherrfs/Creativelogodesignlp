@@ -17,23 +17,24 @@ import LpImgSec from "../../components/LandingPage/LpImgSec"
 import LpImgSec1 from "../../images/googlepartner.png"
 import LpImgSec2 from "../../images/inc500.png"
 import LpImgSec3 from "../../images/forbes.png"
-import whyservice1 from '../../images/Custom Web.png';
-import whyservice2 from '../../images/Mobile App Developement.png';
-import whyservice3 from '../../images/Ecommerce Solution.png';
-import whyservice4 from '../../images/Responsive Web Design.png';
-import whyservice5 from '../../images/Content Management System.png';
-import whyservice6 from '../../images/Web Application and Development.png';
-import whyservice7 from '../../images/SEO BOX.png';
-import whyservice8 from '../../images/UI-UX.png';
-import whyservice9 from '../../images/CLoud.png';
+import whyservice1 from '../../images/whyservice1.svg';
+import whyservice2 from '../../images/whyservice2.svg';
+import whyservice3 from '../../images/whyservice3.svg';
+import whyservice4 from '../../images/whyservice4.svg';
+import whyservice5 from '../../images/whyservice5.svg';
+import whyservice6 from '../../images/whyservice6.svg';
+import whyservice7 from '../../images/whyservice7.svg';
+import whyservice8 from '../../images/whyservice8.svg';
+import whyservice9 from '../../images/whyservice9.svg';
 
 
 import LpLogoSlider from "../../components/LandingPage/LpLogoSlider"
-import LpLogoSlider1 from "../../images/lplogoslider1.png"
-import LpLogoSlider2 from "../../images/lplogoslider2.png"
-import LpLogoSlider3 from "../../images/lplogoslider3.png"
-import LpLogoSlider4 from "../../images/lplogoslider4.png"
-import LpLogoSlider5 from "../../images/lplogoslider5.png"
+import LpLogoSlider1 from "../../images/logoslider1.svg"
+import LpLogoSlider2 from "../../images/logoslider2.svg"
+import LpLogoSlider3 from "../../images/logoslider3.svg"
+import LpLogoSlider4 from "../../images/logoslider4.svg"
+import LpLogoSlider5 from "../../images/logoslider5.svg"
+
 import OurWorkProcess from "../../components/LandingPage/OurWorkProcess"
 import AllInOneCombo from "../../components/LandingPage/AllInOneSection"
 import LpCtaSec2 from "../../components/LandingPage/LpCtaSec2"
@@ -55,67 +56,67 @@ import LeftImageSec from "../../components/LandingPage/LeftImageSec"
 const heading = {
     title: (
         <>
-           Interested in our services?
+           Premium Design Services for Your Business
         </>
     ),
     // highlight:"Animation Video",
     // title2: "Production Company in the USA"
 };
-const description = "Drop us a message, and our experts will reach out soon!";
+const description = "Creative Logo Design in the UK offers a complete range of services, including professional logo design, bespoke stationery, and innovative web design. Our talented designers and developers creates timeless and captivating designs to ensure your brand leaves a lasting impression and stands out in today’s competitive market.";
 const steps = [
     {
         image: whyservice1,
-        alt: "Custom Web Development",
-        title: "Custom Web Development",
-        description: "Custom website websites built from scratch to meet specific business needs."
+        alt: "Custom Logo Design",
+        title: "Custom Logo Design",
+        description: "Get custom logo design services in UK for every industry, crafted by expert local logo designers to showcase your brand."
     },
     {
         image: whyservice2,
-        alt: "Mobile App Development",
-        title: "Mobile App Development",
-        description: "Apps are developed using React Native, Flutter, & Swift, utilising Figma, Adobe XD, & Sketch for prototyping and UI/UX design to ensure optimised performance & seamless user experiences."
+        alt: "Brand Stationary Design",
+        title: "Brand Stationary Design",
+        description: "Our stationery design services include professional business cards, eye-catching flyers, and premium branding materials to elevate your business."
     },
     {
         image: whyservice3,
-        alt: "E-Commerce Solutions",
-        title: "E-Commerce Solutions",
-        description: "Building online stores with secure payment systems and inventory management."
+        alt: "UI/UX Design",
+        title: "UI/UX Design",
+        description: "We specialise in crafting intuitive user interfaces & seamless user experiences that enhance usability, improve functionality, and drive engagement."
     },
     {
         image: whyservice4,
-        alt: "Responsive Web Design",
-        title: "Responsive Web Design",
-        description: "Designing websites that provide optimal viewing experiences across all devices."
+        alt: "Custom Web Development",
+        title: "Custom Web Development",
+        description: "We develop high-performance mobile apps using React Native, Flutter, and Swift, ensuring seamless functionality across platforms"
     },
     {
         image: whyservice5,
-        alt: "Content Management Systems",
-        title: "Content Management Systems",
-        description: "Creating and integrating platforms like WordPress, Joomla, and Drupal for easy content management."
+        alt: "E-Commerce Solutions",
+        title: "E-Commerce Solutions",
+        description: "Developing online stores with secure payment systems, efficient inventory management, and seamless shopping experiences for your customers."
     },
     {
         image: whyservice6,
         alt: "Web Application Development",
         title: "Web Application Development",
-        description: "Building dynamic, interactive web apps for various business functions."
+        description: "Our web application development services focus on creating dynamic, interactive solutions that cater to a wide range of business needs."
     },
     {
         image: whyservice7,
-        alt: "SEO & Digital Marketing",
-        title: "SEO & Digital Marketing",
-        description: "Optimising websites for search engines and driving online traffic through digital marketing strategies."
+        alt: "Mobile App Development",
+        title: "Mobile App Development",
+        description: "We develop high-performance mobile apps using React Native, Flutter, and Swift, ensuring seamless functionality across platforms."
     },
     {
         image: whyservice8,
-        alt: "UI/UX Design",
-        title: "UI/UX Design",
-        description: "Designing intuitive user interfaces and experiences to enhance usability and engagement."
+        alt: "Content Management Systems",
+        title: "Content Management Systems",
+        description: "Our content management systems provide intuitive platforms designed for easy content creation, management, & publishing, streamlining website updates & enhancing overall functionality for businesses."
     },
     {
         image: whyservice9,
-        alt: "Cloud Solutions",
-        title: "Cloud Solutions",
-        description: " Implementing scalable cloud infrastructure for hosting, storage, and collaboration."
+        alt: "SEO & Digital Marketing",
+        title: "SEO & Digital Marketing",
+        description: "Boost your online presence with our SEO optimization and digital marketing strategies to drive targeted traffic and increase visibility."
     },
  
 ];
@@ -192,63 +193,22 @@ const LpPage = () => {
             />
 
 <div>
-                <LpImgSec
-                    backgroundColor="#f0f0f0" // Example background color
-                    images={imagesData}
-                />
-            </div>
-            {/* <LpthirdSection /> */}
-            {/* <LpCta1 /> */}
-            {/* <div className="py-4 py-md-5">
-                <ImageRightBanner
-                    // subHeading="ABOUT US"
-                    heading="Customized Web Development Services That Talk To Your Audience"
-                    description={
-                        <>
-                            Enhance your brand's intelligence in the market with our innovative custom website design. To Stay ahead of the competition one needs a marvelous website developer. Therefore, by utilizing the world's most popular Content Management System. Our website redesign services can transform your brand from bland to standout, ensuring you are the coolest brand in the market.                        </>
-                    }
-                    imageSrc={lpImage}
-                    objectfit="contain"
-                    imageHeight="500px"  // Set height here
-                    imageWidth="100%"     // Set width here
-                    borderRadius="30px"
-                    reverseOrder={true}
-                    updatePopupTitle={handleTitleChange}
-                />
-            </div> */}
-            {/* <LpServiceIconBox
-                backgroundColor="#f9f9f9" // Example background color
-                servicesTitle="We Specialize In Coding High Performance Websites"
-                // message="Drop us a message, and our experts will get back to you shortly."
-                iconBoxes={iconBoxesData}
-            />
-           
-            <OurWorkProcess />
-            <AllInOne updatePopupTitle={handleTitleChange} />
-     
-          
-       
-            /> */}
-            {/* <div> */}
+<LpLogoSlider logos={logosData} />
+
+
                 {/* <LpImgSec
-                    backgroundColor="#f0f0f0" // Example background color
+                    backgroundColor="#f0f0f0"
                     images={imagesData}
-                />
-            </div> */}
-            {/* <OurWorkProcess /> */}
-            {/* <AllInOneCombo updatePopupTitle={handleTitleChange} />
-            <div style={{ padding: '100px 0px 50px 0px' }}>
-                <LpPortfolio updatePopupTitle={handleTitleChange} />
-            </div> */}
-            {/* <div style={{ padding: '100px 0px 50px 0px' }}>
-            </div> */}
+                /> */}
+            </div>
+           
 
        <AllInOne updatePopupTitle={handleTitleChange} />
 
             <CustomSection/>
             <LeftImageSec/>
             
-            <LpLogoSlider logos={logosData} />
+            
             <LpCtaSec2 />
 
             <TestimonialSection updatePopupTitle={handleTitleChange} />

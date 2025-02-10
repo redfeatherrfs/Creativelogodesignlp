@@ -1,13 +1,13 @@
 import React, { useEffect } from 'react';
 import '../../LandingPage.css'; // Ensure the path is correct
-import blogo1 from '../../images/breact.png';
-import blogo2 from '../../images/bnop.png';
-import blogo3 from '../../images/bwoo.png';
-import blogo4 from '../../images/bwordpress.png';
-import blogo5 from '../../images/bshopify.png';
-import blogo6 from '../../images/bvue.png';
-import blogo7 from '../../images/bphp.png';
-import blogo8 from '../../images/blara.png';
+import blogo1 from '../../images/lplogoslider1.svg';
+import blogo2 from '../../images/lplogoslider2.svg';
+import blogo3 from '../../images/lplogoslider3.svg';
+import blogo4 from '../../images/lplogoslider4.svg';
+import blogo5 from '../../images/lplogoslider5.svg';
+// import blogo6 from '../../images/bvue.png';
+// import blogo7 from '../../images/bphp.png';
+// import blogo8 from '../../images/blara.png';
 
 const LanguageLogos = () => {
   useEffect(() => {
@@ -24,9 +24,9 @@ const LanguageLogos = () => {
         <img src={blogo3} alt="Woo Logo" />
         <img src={blogo4} alt="WordPress Logo" />
         <img src={blogo5} alt="Shopify Logo" />
-        <img src={blogo6} alt="Vue Logo" />
+        {/* <img src={blogo6} alt="Vue Logo" />
         <img src={blogo7} alt="PHP Logo" />
-        <img src={blogo8} alt="Laravel Logo" />
+        <img src={blogo8} alt="Laravel Logo" /> */}
       </div>
     </div>
   );
