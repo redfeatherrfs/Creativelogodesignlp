@@ -22,6 +22,21 @@
 }
 
 
+.lpbanner-list {
+    list-style: none;
+    padding: 0;
+    color: white;
+  }
+  
+  .lpbanner-list li {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  
+
+
 /* Keyframes for blinking animation */
 @keyframes blinker {
     50% {
@@ -70,9 +85,9 @@
 }
 
 .lpbanner-logo {
-    width: 40%;
+    width: 30%;
     height: auto;
-    margin-bottom: 40px;
+    /* margin-bottom: 40px; */
 }
 
 .lpbanner-heading {
@@ -571,7 +586,8 @@ textarea.lpbanner-input.lpbanner-textarea {
     position: relative; /* Ensures content is positioned above the background */
     background-size: cover; /* Ensures the image covers the whole area */
     background-position: center; /* Centers the background image */
-    background-image: url('./images/Group 1000009907.png'); /* Adjust the path */
+    /* background-image: url('./images/Group 1000009907.png');  */
+    background: linear-gradient(to bottom, #CE417A, #77318F);
 }
 
 .lp-cta-sec2 h2 {
@@ -595,15 +611,69 @@ textarea.lpbanner-input.lpbanner-textarea {
     border-radius: 5px;
     font-weight: bold;
     transition: all 0.3s ease;
-    width: 100%; /* Full width for small devices */
+    width: 100%;
     max-width: 200px;
-    margin-top: 20px; /* Added margin for spacing */
+    margin-top: 20px;
+    position: relative; /* Needed for pseudo-element positioning */
+    overflow: visible; /* Ensure borders aren't clipped */
+}
+
+/* Top extending border */
+.cta2-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180%; /* Extends beyond button */
+    height: 2px;
+    background: linear-gradient(to bottom, #f0f0f0ef, #ffffffe5);
+}
+
+/* Bottom extending border */
+.cta2-button::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180%;
+    height: 2px;
+    background: linear-gradient(to bottom, #f0f0f0ef, #ffffffe5);
+}
+
+/* Left extending border */
+.cta2-button::before,
+.cta2-button::after,
+.cta2-button span::before,
+.cta2-button span::after {
+    content: '';
+    position: absolute;
+    background: linear-gradient(to bottom, #f0f0f0ef, #ffffffe5);
+}
+
+/* Left border extending */
+.cta2-button span::before {
+    width: 2px;
+    height: 200%; /* Extends above & below button */
+    left: -1px;
+    top: -46%;
+}
+
+/* Right border extending */
+.cta2-button span::after {
+    width: 2px;
+    height: 200%;
+    right: -1px;
+    top: -46%;
 }
 
 .cta2-button:hover {
     background-color: #f0f0f0;
     color: #333;
 }
+
+
 @media (max-width: 1024px) {
     .lp-cta-sec2 {
         height: auto; /* Make height auto to avoid stretching on small screens */
@@ -838,6 +908,29 @@ textarea.lpbanner-input.lpbanner-textarea {
         /* Medium font size on tablets */
 
     }
+    /* Top extending border */
+.cta2-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 133%; /* Extends beyond button */
+    height: 2px;
+    background: linear-gradient(to bottom, #f0f0f0ef, #ffffffe5);
+}
+
+/* Bottom extending border */
+.cta2-button::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 133%;
+    height: 2px;
+    background: linear-gradient(to bottom, #f0f0f0ef, #ffffffe5);
+}
 
     /***************** End LpLogo Slider Sections **************/
 }
@@ -861,7 +954,7 @@ textarea.lpbanner-input.lpbanner-textarea {
         /* Align items to the start */
     }
     .lpbanner-logo {
-        width: 99%;
+        width: 176px;
         height: auto;
         margin-bottom: 30px;
     }

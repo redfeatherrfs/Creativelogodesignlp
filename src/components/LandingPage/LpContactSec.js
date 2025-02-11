@@ -50,7 +50,9 @@ const SupportSection = () => {
           </Col>
 
         </Row>
-        <Row className="footer-row justify-content-center">
+
+
+        {/* <Row className="footer-row justify-content-center">
   
             <Col xs={12} md={4} className="footer-col copyright-text text-md-start text-center">
                 
@@ -59,7 +61,7 @@ const SupportSection = () => {
           <Link to="https://www.facebook.com/webdesignmaniauk/" target='blank' className="text-light"><FaFacebookF size={25} /></Link>
           <Link to="https://www.linkedin.com/company/web-design-mania/" target='blank'  className="text-light"><FaLinkedinIn size={25} /></Link>
           <Link to="https://www.instagram.com/web_design_mania_uk/" target='blank' className="text-light"><FaInstagram size={25} /></Link>
-          {/* <Link to="#" className="text-light"><FaYoutube size={25} /></Link> */}
+        
         </div>
             </Col>
             <Col xs={12} md={4} className="footer-col terms-links text-md-end text-center">
@@ -71,7 +73,7 @@ const SupportSection = () => {
                 <a href="https://webdesignmania.co.uk/lp/privacy" target="_blank">Privacy Policy</a>
                 </p>
             </Col>
-        </Row>
+        </Row> */}
 
       </Container>
     </div>

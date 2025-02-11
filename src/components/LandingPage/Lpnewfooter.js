@@ -1,0 +1,63 @@
+import React from "react";
+import { Container, Row, Col } from "react-bootstrap";
+import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import "../../lp-new-footer.css";
+import webdesignlogo from "../../images/creativelogo.svg";
+
+const NewFooter = () => {
+  return (
+    <footer className="lp-new-footer bg-dark text-light py-4">
+      <Container>
+        {/* First Row - Logo Only */}
+        <Row className="lp-footer-new-logo">
+          <Col>
+            <img src={webdesignlogo} alt="Creative Logo Design" className="lp-footer-logo mb-3" />
+          </Col>
+        </Row>
+
+        {/* Second Row - Description & Contact Info */}
+        <Row className="mb-3">
+          <Col md={7} className="lp-footer-left">
+            <p className="lp-footer-text">
+              Located in Wembley, UK, Creative Logo Design is a leading design agency dedicated to delivering exceptional logo design, branding, graphic design, and web development services. We specialise in creating unique, bespoke designs that resonate with your brand's essence. Whether you're launching a new venture or looking to refresh an established brand, we provide innovative, visually striking solutions to help you stand out. Our commitment to high-quality craftsmanship and client-focused results ensures your project is executed with precision and care.
+            </p>
+          </Col>
+          <Col md={5} className="lp-footer-right">
+            <h5 className="lp-contact-title">Contact Info</h5>
+            <ul className="list-unstyled">
+              <li>
+                <FaPhoneAlt className="lp-footer-icon" />
+                <a href="tel:02045112054" target="_blank" rel="noopener noreferrer"> 0204-511-2054</a>
+              </li>
+              <li>
+                <FaEnvelope className="lp-footer-icon" />
+                <a href="mailto:support@creativelogodesign.co.uk" target="_blank" rel="noopener noreferrer">
+                  support@creativelogodesign.co.uk
+                </a>
+              </li>
+              <li>
+                <FaMapMarkerAlt className="lp-footer-icon" />
+                <a href="https://goo.gl/maps/xyz" target="_blank" rel="noopener noreferrer">
+                  Continental House, 497 Sunleigh Road, Wembley, England, HA0 4LY
+                </a>
+              </li>
+            </ul>
+          </Col>
+        </Row>
+
+        {/* Third Row - Copyright & Links */}
+        <Row className="lp-footer-bottom pt-3">
+          <Col md={6}>
+            <p className="mb-0">©Copyright 2025, <strong>CreativeLogoDesign.</strong></p>
+          </Col>
+          <Col md={6} className="text-md-end">
+            <a href="/lp/terms" className="lp-footer-link">Terms & Conditions</a> | 
+            <a href="/lp/privacy" className="lp-footer-link"> Privacy Policy</a>
+          </Col>
+        </Row>
+      </Container>
+    </footer>
+  );
+};
+
+export default NewFooter;

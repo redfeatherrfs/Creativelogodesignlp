@@ -1,0 +1,133 @@
+.lp-new-footer {
+    background-color: #222;
+    color: #fff;
+  }
+
+
+  .lp-footer-left {
+    padding-right: 50px;
+  }
+  
+
+  .lp-footer-right {
+    padding-right: 50px;
+  }
+  
+  .lp-footer-logo {
+    width: 150px;
+  }
+  
+  .lp-footer-text {
+    text-align: justify;
+    font-size: 14px;
+    opacity: 0.8;
+  }
+  
+  .lp-contact-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .lp-footer-icon {
+    width: 36px;  /* Circle ka proper size */
+    height: 36px; 
+    border-radius: 50%;  /* Perfect round shape */
+    background-color: white; /* White background */
+    color: #ff4081; /* Icon ka color */
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    font-size: 16px; /* Icon ka size */
+    padding: 8px;
+    margin-right: 9px;
+    margin-top: 9px;
+}
+
+  
+  .lp-footer-right a {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .lp-footer-right a:hover {
+    text-decoration: underline;
+  }
+  
+  .lp-footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 15px;
+  }
+  
+  .lp-footer-link {
+    margin-left: 10px;
+  }
+
+
+  a.lp-footer-link {
+    text-decoration: none;
+    color: white;
+}
+
+.lp-footer-right ul li {
+    display: flex;
+    align-items: center; /* Icon aur text ek line me center */
+    gap: 10px; /* Icon aur text ke beech spacing */
+    margin-bottom: 8px; /* List items ke beech spacing */
+}
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .lp-footer-logo {
+        width: 120px; /* Reduce logo size */
+    }
+
+    .lp-footer-text, .lp-footer-right {
+        text-align: center; /* Center align text */
+    }
+
+    .lp-footer-right ul {
+        padding: 0;
+    }
+
+    .lp-footer-right ul li {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .lp-footer-right a {
+        display: inline-block;
+        margin-top: 5px;
+    }
+
+    .lp-footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lp-footer-bottom p {
+        margin-bottom: 10px;
+    }
+
+    .lp-footer-bottom a {
+        display: block;
+        margin-bottom: 5px;
+    }
+    .lp-footer-new-logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    
+  .lp-footer-left {
+    padding-right: 0px;
+  }
+  
+
+  .lp-footer-right {
+    padding-right: 0px;
+  }
+}
+  

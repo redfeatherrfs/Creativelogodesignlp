@@ -8,6 +8,7 @@ import bracket from '../../images/bracket.png';
 import trustpilot from '../../images/trustpilotfinal.png';
 import clutch from '../../images/clutchicon.png';
 import barkicon from '../../images/barkicon.png';
+import { FaCheckCircle } from "react-icons/fa";
 
 import '../../LandingPage.css';
 import { useNavigate } from "react-router-dom";
@@ -125,11 +126,25 @@ const Lpbanner = ({ updatePopupTitle }) => {
                         </div>
 
                         <div className="lp-banner-margin">
-                            <p className="lpbanner-text">Web Design Mania is your ultimate toolkit for visionary web development, packed with advanced features to supercharge your digital journey. </p>
-                            <div className="lpbanner-buttons">
-                                <button className="btn btn-dark lpbanner-btn" data-bs-toggle="modal" data-bs-target="#popupForm" onClick={() => updatePopupTitle('Website Starter Package - £199')}>Get Started</button>
-                                <a className="btn btn-outline-light lpbanner-btn" href="#pricing-section" >View Pricing</a>
-                            </div>
+                        <p className="lpbanner-text">
+  Creative Logo Design specialises in crafting unique, professional logos that capture your brand's essence and leave a lasting impression.
+</p>
+
+<ul className="lpbanner-list">
+  <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Top-Ranked Logo Design Agency in the UK</li>
+  <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Recognised for Award-Winning Designers</li>
+  <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Enjoy Unlimited Revisions to Perfect Your Logo</li>
+  <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Bespoke Design Solutions to Meet Your Unique Needs</li>
+</ul>
+
+<div className="lpbanner-buttons">
+  <button className="btn btn-dark lpbanner-btn" data-bs-toggle="modal" data-bs-target="#popupForm" onClick={() => updatePopupTitle('Website Starter Package - £199')}>
+    Get Started
+  </button>
+  <a className="btn btn-outline-light lpbanner-btn" href="#pricing-section">
+    View Pricing
+  </a>
+</div>
                             <div className="lpbanner-badges">
                                 {/* <img src={clutch} alt="Clutch" /> */}
                                 <a target="_blank" href="https://www.trustpilot.com/review/creativelogodesign.co.uk">

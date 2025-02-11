@@ -35,6 +35,14 @@ import LpLogoSlider3 from "../../images/logoslider3.svg"
 import LpLogoSlider4 from "../../images/logoslider4.svg"
 import LpLogoSlider5 from "../../images/logoslider5.svg"
 
+
+import LogoSlider1 from "../../images/lplogoslider1.png"
+import LogoSlider2 from "../../images/lplogoslider2.png"
+import LogoSlider3 from "../../images/lplogoslider3.png"
+import LogoSlider4 from "../../images/lplogoslider4.png"
+import LogoSlider5 from "../../images/lplogoslider5.png"
+
+
 import OurWorkProcess from "../../components/LandingPage/OurWorkProcess"
 import AllInOneCombo from "../../components/LandingPage/AllInOneSection"
 import LpCtaSec2 from "../../components/LandingPage/LpCtaSec2"
@@ -48,6 +56,7 @@ import WhyChooseService from "../../components/LandingPage/lpservices"
 import AllInOne from "../../components/LandingPage/Allinonenew"
 import CustomSection from "../../components/LandingPage/CustomSectionScrol"
 import LeftImageSec from "../../components/LandingPage/LeftImageSec"
+import NewFooter from "../../components/LandingPage/Lpnewfooter"
 
 
 
@@ -158,6 +167,20 @@ const logosData = [
     { src: LpLogoSlider2, alt: 'Logo 7' },
 ];
 
+const logosData2 = [
+    { src: LogoSlider1, alt: 'Logo 1', },
+    { src: LogoSlider2, alt: 'Logo 2' },
+    { src: LogoSlider3, alt: 'Logo 3' },
+    { src: LogoSlider4, alt: 'Logo 4' },
+    { src: LogoSlider5, alt: 'Logo 5' },
+    { src: LogoSlider1, alt: 'Logo 6' },
+    { src: LogoSlider2, alt: 'Logo 7' },
+];
+
+
+
+
+
 const LpPage = () => {
 
     const [title, setTitle] = useState('')
@@ -165,7 +188,9 @@ const LpPage = () => {
     const handleTitleChange = newTitle => setTitle(newTitle)
 
     return (
+        
         <>
+        
             <Helmet>
                 <title>Web Design Service Starts from £199 - Web Design Mania</title>
                 <meta name="description" content="Get custom web design and development services from UK #1 design company specializes in website design and marketing. Best bespoke web designers and developers team." />
@@ -208,7 +233,7 @@ const LpPage = () => {
             <CustomSection/>
             <LeftImageSec/>
             
-            
+            <LpLogoSlider logos={logosData2} />
             <LpCtaSec2 />
 
             <TestimonialSection updatePopupTitle={handleTitleChange} />
@@ -216,6 +241,7 @@ const LpPage = () => {
             <LpContactSec />
             {/* <LpFooterSec /> */}
             <PopupForm title={title} />
+            <NewFooter/>
         </>
     )
 }

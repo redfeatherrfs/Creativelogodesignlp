@@ -99,7 +99,7 @@ const ContactForm = () => {
     return (
         <section className="ebook-contact-form container">
             <div className="row">
-            <div className="col-md-5 left-column">
+            {/* <div className="col-md-5 left-column">
                 <h3>Contact Us</h3>
                 <h2>Let's Build Your <br /> Digital Future</h2>
                 <ul className="contact-info">
@@ -116,21 +116,23 @@ const ContactForm = () => {
                         <a href="https://maps.app.goo.gl/hzEmaUB6sqde6kH28" target="_blank">497 Sunleigh Rd, Wembley HA0 4LY, UK</a>
                     </li>
                 </ul>
-            </div>
+            </div> */}
 
 
-                <div className="col-md-7">
+                <div className="col-md-12">
                     <div className='text-center'>
+                    <h3>Contact Us</h3>
+                    <h2>Let's Build Your Digital Future</h2>
                         {/* <h2>Let's Start Your Project <br />
                             <br /></h2> */}
                     </div>
                     <form onSubmit={handleSubmit} method='POST' id='contactForm'>
-    <div className="row mb-3">
+    <div className="row mb-4">
         <div className="col">
             <input
                 type="text"
                 className="form-control"
-                placeholder="Your full name*"
+                placeholder="Full Name*"
                 name='name'
                 value={formData.name}
                 onChange={handleChange}
@@ -147,7 +149,7 @@ const ContactForm = () => {
             <input
                 type="email"
               className="form-control"
-                placeholder="E-mail address*"
+                placeholder="Email*"
                 name='email'
                 value={formData.email}
                 onChange={handleChange}
@@ -159,11 +161,11 @@ const ContactForm = () => {
                                 )}
         </div>
     </div>
-    <div className="mb-3">
+    <div className='mb-4'>
         <input
             type="tel"
             className="form-control"
-            placeholder="Phone Number*"
+            placeholder="Contact Number*"
             name='phone'
             value={formData.phone}
             onChange={handleChange}
@@ -176,11 +178,11 @@ const ContactForm = () => {
                                     <div className="error-message">Please enter a valid phone number (between 10 and 15 digits, with an optional '+').</div>
                                 )}
     </div>
-    <div className="mb-3">
+    <div className='mb-4' >
         <textarea
            className="form-control"
             rows="5"
-            placeholder="Your message*"
+            placeholder="Your Message*"
             name='message'
             value={formData.message}
             onChange={handleChange}
@@ -201,14 +203,16 @@ const ContactForm = () => {
         ) : 'Submit Now'}
     </button> */}
     
-    <button type="submit" className="btn-submit" disabled={loading}>
-    {loading ? (
-        <>
-            <span className="spinner-border spinner-border-sm me-2" aria-hidden="true"></span>
-            <span role="status">Submitting...</span>
-        </>
-    ) : 'Submit Now'}
-</button>
+    <div style={{ display: "flex", justifyContent: "center" }}>
+        <button type="submit" className="btn-submit" disabled={loading}>
+            {loading ? (
+                <>
+                    <span className="spinner-border spinner-border-sm me-2" aria-hidden="true"></span>
+                    <span role="status">Submitting...</span>
+                </>
+            ) : 'Submit Now'}
+        </button>
+    </div>
 
 </form>
 

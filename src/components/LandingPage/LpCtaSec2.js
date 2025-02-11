@@ -20,7 +20,7 @@ const LpCtaSec2 = () => {
                 {/* <!-- Column 2: Button --> */}
                 <div class="col-md-4 text-center">
                     <a target="_blank" href="https://wa.me/+442030986461">
-                        <button class="cta2-button">Request a Free Quote</button>
+                        <button class="cta2-button"><span>Request a Free Quote</span></button>
                     </a>
                 </div>
             </div>

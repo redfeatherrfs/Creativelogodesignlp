@@ -58,7 +58,20 @@
   .service-list li {
     margin-bottom: 10px; /* Space between each list item */
   }
+
+  .service-list {
+    list-style: none;
+    padding: 0;
+  }
   
+  .service-list li {
+    display: grid;
+    grid-template-columns: auto 1fr; /* Icon ke liye auto width aur text ke liye full width */
+    align-items: start;
+    font-size: 16px;
+    margin-bottom: 8px;
+    gap: 10px; /* Icon aur text ke darmiyan spacing */
+  }
   
   /* Buttons */
   .action-buttons button {
