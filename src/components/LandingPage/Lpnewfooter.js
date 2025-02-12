@@ -51,8 +51,8 @@ const NewFooter = () => {
             <p className="mb-0">©Copyright 2025, <strong>CreativeLogoDesign.</strong></p>
           </Col>
           <Col md={6} className="text-md-end">
-            <a href="/lp/terms" className="lp-footer-link">Terms & Conditions</a> | 
-            <a href="/lp/privacy" className="lp-footer-link"> Privacy Policy</a>
+            <a href="/logo-design-offer/terms" className="lp-footer-link">Terms & Conditions</a> | 
+            <a href="/logo-design-offer/privacy" className="lp-footer-link"> Privacy Policy</a>
           </Col>
         </Row>
       </Container>
