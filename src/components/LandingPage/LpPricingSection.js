@@ -20,11 +20,13 @@ const LpPricingSection = ({ updatePopupTitle }) => {
                         "4 Free Revisions",
                         "Dedicated Project Manager",
                         "24 - 48 Hours Delivery",
-                    ],
-                    whatYouWillGet: [
                         "1 Finalized Logo",
                         "2 File Formats (PNG, JPG)",
                     ],
+                    // whatYouWillGet: [
+                    //     "1 Finalized Logo",
+                    //     "2 File Formats (PNG, JPG)",
+                    // ],
                 },
                 {
                     title: "Standard Logo Package",
@@ -36,11 +38,13 @@ const LpPricingSection = ({ updatePopupTitle }) => {
                         "8 Free Revisions",
                         "Dedicated Project Manager",
                         "24 - 48 Hours Delivery",
-                    ],
-                    whatYouWillGet: [
                         "1 Finalized Logo",
                         "3 File Formats (JPG, PNG, PDF)",
                     ],
+                    // whatYouWillGet: [
+                    //     "1 Finalized Logo",
+                    //     "3 File Formats (JPG, PNG, PDF)",
+                    // ],
                 },
                 {
                     title: "Elite Logo Package",
@@ -52,11 +56,13 @@ const LpPricingSection = ({ updatePopupTitle }) => {
                         "Unlimited Revisions",
                         "Dedicated Project Manager",
                         "24 - 48 Hours Delivery",
-                    ],
-                    whatYouWillGet: [
                         "1 Finalized Logo",
                         "All File Formats (Ai, PSD, EPS, PNG, JPG, PDF)",
                     ],
+                    // whatYouWillGet: [
+                    //     "1 Finalized Logo",
+                    //     "All File Formats (Ai, PSD, EPS, PNG, JPG, PDF)",
+                    // ],
                 },
             ],
         },
