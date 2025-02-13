@@ -865,6 +865,26 @@ h1.thankyou {
     margin: 0 5px;
 } */
 
+/* Web Scroller Styling */
+::-webkit-scrollbar {
+    width: 8px; /* Thin scrollbar */
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1; /* Light background */
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #F14772; /* Scrollbar color */
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #d0355f; /* Darker shade on hover */
+}
+
+
 
 .d-flex.justify-content-center.align-items-center.thankyou.container {
     padding: 200px 10px 200px 10px;
