@@ -100,7 +100,6 @@ const LpPricingSection = ({ updatePopupTitle }) => {
                 {
                     title: "Professional Package",
                     subtitle: "Best Value for Money Guaranteed!",
-                    // Add this flag for the Best Seller badge
                     price: "£249",
                     originalPrice: "£830",
                     features: [
@@ -217,14 +216,14 @@ const LpPricingSection = ({ updatePopupTitle }) => {
                                     <Col key={index} lg={4} md={6} sm={12} className="mb-3">
                                         <div className="package">
                                             <div className="package-header">
-                                                <h5>
-                                                    {item.title}
+                                                <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap' }}>
+                                                    <h5 style={{ margin: 0 }}>{item.title}</h5>
                                                     {item.isBestSeller && (
                                                         <span className="best-seller-badge">
                                                             BEST SELLER
                                                         </span>
                                                     )}
-                                                </h5>
+                                                </div>
                                                 <h6>{item.subtitle} <strong>{item.boldTitle}</strong></h6>
                                                 <div className="price">
                                                     <h2>{item.price}</h2>
