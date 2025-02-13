@@ -91,7 +91,7 @@ const PopupForm = ({ title }) => {
                 document.querySelector('button[data-bs-dismiss]').click()
                 setLoading(false)
                 if (success)
-                    navigate('https://creativelogodesign.co.uk/thanks.php')
+                    window.location.href = "/thanks.php";
                 else
                     Swal.fire('Error', message, 'error')
             })

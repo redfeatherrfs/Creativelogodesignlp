@@ -96,7 +96,7 @@ const Lpbanner = ({ updatePopupTitle }) => {
             .then(({ success, message }) => {
                 setLoading(false)
                 if (success)
-                    navigate('https://creativelogodesign.co.uk/thanks.php')
+                    window.location.href = "/thanks.php";
                 else
                     Swal.fire('Error', message, 'error')
             })
