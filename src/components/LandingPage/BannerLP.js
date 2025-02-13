@@ -120,31 +120,31 @@ const Lpbanner = ({ updatePopupTitle }) => {
                                 style={{ marginRight: '10px' }} 
                             /> */}
                             <h1 className="lpbanner-heading">
-                            Custom Logo Design   <br />
-                            Starts just <span className="lpbanner-price"><img className="saleprice" src={saleprice} alt="199" /></span>
+                                Custom Logo Design   <br />
+                                Starts just <span className="lpbanner-price"><img className="saleprice" src={saleprice} alt="199" /></span>
                             </h1>
                         </div>
 
                         <div className="lp-banner-margin">
-                        <p className="lpbanner-text">
-  Creative Logo Design specialises in crafting unique, professional logos that capture your brand's essence and leave a lasting impression.
-</p>
+                            <p className="lpbanner-text">
+                                Creative Logo Design specialises in crafting unique, professional logos that capture your brand's essence and leave a lasting impression.
+                            </p>
 
-<ul className="lpbanner-list">
-  <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Top-Ranked Logo Design Agency in the UK</li>
-  <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Recognised for Award-Winning Designers</li>
-  <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Enjoy Unlimited Revisions to Perfect Your Logo</li>
-  <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Bespoke Design Solutions to Meet Your Unique Needs</li>
-</ul>
+                            <ul className="lpbanner-list">
+                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Top-Ranked Logo Design Agency in the UK</li>
+                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Recognised for Award-Winning Designers</li>
+                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Enjoy Unlimited Revisions to Perfect Your Logo</li>
+                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Bespoke Design Solutions to Meet Your Unique Needs</li>
+                            </ul>
 
-<div className="lpbanner-buttons">
-  <button className="btn btn-dark lpbanner-btn" data-bs-toggle="modal" data-bs-target="#popupForm" onClick={() => updatePopupTitle('Website Starter Package - £199')}>
-    Get Started
-  </button>
-  <a className="btn btn-outline-light lpbanner-btn" href="#pricing-section">
-    View Pricing
-  </a>
-</div>
+                            <div className="lpbanner-buttons">
+                                <button className="btn btn-dark lpbanner-btn" data-bs-toggle="modal" data-bs-target="#popupForm" onClick={() => updatePopupTitle('Basic Logo Package - £35')}>
+                                    Get Started
+                                </button>
+                                <a className="btn btn-outline-light lpbanner-btn" href="#pricing-section">
+                                    View Pricing
+                                </a>
+                            </div>
                             <div className="lpbanner-badges">
                                 {/* <img src={clutch} alt="Clutch" /> */}
                                 <a target="_blank" href="https://www.trustpilot.com/review/creativelogodesign.co.uk">
@@ -161,15 +161,15 @@ const Lpbanner = ({ updatePopupTitle }) => {
                             // backgroundImage: `url(${formbg2})`, 
                             // backgroundSize: 'cover', 
                             // backgroundPosition: 'center',
-                            padding: '50px', 
-                            borderRadius: '5px', 
-                            
+                            padding: '50px',
+                            borderRadius: '5px',
+
                         }}
                     >
                         <div className="lpbanner-form mx-3 mx-sm-0">
                             <h3 className="lpbanner-form-title">Request a Logo Design Quote</h3>
                             <p>Avail Our 70% Discount Offer for Logo Design</p>
-                        
+
 
                             <form method="POST" onSubmit={handleSubmit} id="bannerForm" noValidate>
 

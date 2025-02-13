@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaTwitter, FaLinkedin, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
 import "../../lp-new-footer.css";
 import webdesignlogo from "../../images/creativelogo.svg";
 
@@ -21,6 +21,12 @@ const NewFooter = () => {
             <p className="lp-footer-text">
               Located in Wembley, UK, Creative Logo Design is a leading design agency dedicated to delivering exceptional logo design, branding, graphic design, and web development services. We specialise in creating unique, bespoke designs that resonate with your brand's essence. Whether you're launching a new venture or looking to refresh an established brand, we provide innovative, visually striking solutions to help you stand out. Our commitment to high-quality craftsmanship and client-focused results ensures your project is executed with precision and care.
             </p>
+                 <div className="contactuspg-social-icons d-flex">
+                                                <a href="https://www.facebook.com/Creativelogodesignuk/" target="_blank" className="contactuspg-icon"><FaFacebookF /></a>
+                                                <a href="https://www.instagram.com/creative_logo_design_uk/" target="_blank" className="contactuspg-icon"><FaInstagram /></a>
+         
+                                                <a href="https://www.linkedin.com/company/creativelogo-design-uk/"  target="_blank" className="contactuspg-icon"><FaLinkedin /></a>
+                                            </div>
           </Col>
           <Col md={5} className="lp-footer-right">
             <h5 className="lp-contact-title">Contact Info</h5>

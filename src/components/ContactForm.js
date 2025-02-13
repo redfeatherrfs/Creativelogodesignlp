@@ -105,7 +105,7 @@ const ContactForm = () => {
                 <ul className="contact-info">
                     <li>
                         <FaPhoneAlt className="contact-icon" />
-                        <a href="tel:+02030986461">0203 098 6461</a>
+                        <a href="tel:+02045112054">0204 511 2054</a>
                     </li>
                     <li>
                         <FaEnvelope className="contact-icon" />

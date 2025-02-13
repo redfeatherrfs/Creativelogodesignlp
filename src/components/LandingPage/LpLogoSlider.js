@@ -12,7 +12,7 @@ const LpLogoSlider = ({ logos }) => {
                 {/* Heading */}
                 <div className="row text-center mb-4">
                     <div className="col-12">
-                        <h2>As Featured In</h2>
+                        <h2>Award-Winning Logo Design Company</h2>
                     </div>
                 </div>
 

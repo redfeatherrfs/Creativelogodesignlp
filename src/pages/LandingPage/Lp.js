@@ -192,20 +192,21 @@ const LpPage = () => {
         <>
         
             <Helmet>
-                <title>Web Design Service Starts from £199 - Web Design Mania</title>
-                <meta name="description" content="Get custom web design and development services from UK #1 design company specializes in website design and marketing. Best bespoke web designers and developers team." />
-                <link rel="canonical" href="https://webdesignmania.co.uk/lp/" />
+            <title>Custom Logo Design Starting £35 - Creative Logo Design</title>
+      <meta
+        name="description"
+        content="Creative Logo Design is a UK based design agency specializing in custom logo design services. Our expert logo designers are ready to give your brand an identity."
+      />
+      <meta name="google-site-verification" content="" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta property="og:site_name" content="Creative Logo Design" />
+      <meta
+        property="og:title"
+        content="Custom Logo Design Company in UK | Creative Logo Design"
+      />
+      <meta property="og:type" content="article" />
             </Helmet>
-            {/* <!--  ClickCease.com tracking--> */}
-      <script type='text/javascript'>var script = document.createElement('script');
-      script.async = true; script.type = 'text/javascript';
-      var target = 'https://www.clickcease.com/monitor/stat.js';
-      script.src = target;var elem = document.head;elem.appendChild(script);
-      </script>
-      <noscript>
-      <a href='https://www.clickcease.com' rel='nofollow'><img src='https://monitor.clickcease.com' alt='ClickCease'/></a>
-      </noscript>
-      {/* <!--  ClickCease.com tracking--> */}
+
           
             <TopHead updatePopupTitle={handleTitleChange} />
             <Lpbanner updatePopupTitle={handleTitleChange} />
@@ -230,8 +231,8 @@ const LpPage = () => {
 
        <AllInOne updatePopupTitle={handleTitleChange} />
 
-            <CustomSection/>
-            <LeftImageSec/>
+            <CustomSection updatePopupTitle={handleTitleChange}/>
+            {/* <LeftImageSec/> */}
             
             <LpLogoSlider logos={logosData2} />
             <LpCtaSec2 />

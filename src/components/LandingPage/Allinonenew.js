@@ -2,9 +2,9 @@ import React from 'react';
 import '../../AllInOneSectionnew.css';
 import bg from "../../images/allinonebg.png";
 import image1 from "../../images/websitedesign.svg";
-import image2 from "../../images/logodesign.png";
+import image2 from "../../images/logodesignallinone.svg";
 import image3 from "../../images/stationarydesign.svg";
-import image4 from "../../images/valueadded.png";
+import image4 from "../../images/ValueAddedServices.svg";
 import saleprice from '../../images/price1199.svg';
 
 // Importing the React Icons dot
@@ -32,20 +32,7 @@ const AllInOne = ({ updatePopupTitle }) => {
       {/* Second Row */}
       <div className="container mt-5">
         <div className="row">
-          <div className="col-lg-3 col-md-6">
-            <div className="service-card">
-              <img src={image1} alt="Web Icon" />
-              <h4>WEBSITE DESIGN</h4>
-              <ul className="service-list">
-                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> Unlimited Pages Website</li>
-                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> Content Management System</li>
-                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> Complete Deployment</li>
-                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> 5 Stock Photos + 3 Banner Designs</li>
-                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> Any 3 Social Media Cover Design</li>
-                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> Complete W3C Certified HTML</li>
-              </ul>
-            </div>
-          </div>
+    
           <div className="col-lg-3 col-md-6">
             <div className="service-card">
               <img src={image2} alt="Logo Icon" />
@@ -71,6 +58,21 @@ const AllInOne = ({ updatePopupTitle }) => {
               </ul>
             </div>
           </div>
+
+          <div className="col-lg-3 col-md-6">
+            <div className="service-card">
+              <img src={image1} alt="Web Icon" />
+              <h4>WEBSITE DESIGN</h4>
+              <ul className="service-list">
+                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> Unlimited Pages Website</li>
+                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> Content Management System</li>
+                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> Complete Deployment</li>
+                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> 5 Stock Photos + 3 Banner Designs</li>
+                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> Any 3 Social Media Cover Design</li>
+                <li><GoDotFill style={{ color: 'white', marginRight: '10px' }} /> Complete W3C Certified HTML</li>
+              </ul>
+            </div>
+          </div>
           <div className="col-lg-3 col-md-6">
             <div className="service-card">
               <img src={image4} alt="Services Icon" />
@@ -93,7 +95,7 @@ const AllInOne = ({ updatePopupTitle }) => {
 <div className="container">
   <div className="button-container">
       <button className="letsdiscuss"  data-bs-toggle="modal" data-bs-target="#popupForm" onClick={() => updatePopupTitle('ALL-IN-ONE COMBO - £1199')} >Order Now</button>
-    <a href="tel:+02030986461" className="callnow" >  <button className="live-chat" >Call Now</button></a>
+    <a href="tel:+02045112054" className="callnow" >  <button className="live-chat" >Call Now</button></a>
     </div>
     </div>
     </section>
