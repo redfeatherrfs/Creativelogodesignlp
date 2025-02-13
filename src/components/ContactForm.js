@@ -82,7 +82,7 @@ const ContactForm = () => {
 
         setLoading(true)
 
-        await fetch("https://creativelogodesign.co.uk/logo-design-offer/php_mailer/index.php", {
+        await fetch("hhttps://creativelogodesign.co.uk/logo-design-offer/php_mailer/index.php", {
             method: 'POST',
             body: JSON.stringify(formData)
         })
