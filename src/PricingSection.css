@@ -205,3 +205,22 @@ h2.price-heading.mb-4 {
     padding: 7px 9px;
     font-weight: 600;
 }
+
+
+@media (max-width: 768px) {
+.best-seller-badge {
+    background: #F14772;
+    margin-top: 10px;
+    color: white !important;
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-left: 10px;
+    position: relative;
+    top: -2px;
+    animation: blinker 1slinear infinite;
+}
+}
