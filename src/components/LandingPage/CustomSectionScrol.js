@@ -46,7 +46,8 @@ function CustomSection({updatePopupTitle}) {
     <section className="custom-section" id="scroll-section">
       <Col md={12} className="main-heading-col">
         <h2 className="main-heading">Our Work Speaks</h2> {/* Updated to h2 */}
-        <p className="main-description text-center">Our innovative web design and development services drive success across all industries</p> {/* Description */}
+        <p className="main-description text-center"> Our cutting-edge logo design services foster success across diverse industries, 
+          creating impactful and memorable <br />brand identities. A selection of outstanding brands and organizations we've had the privilege of working with recently.</p> {/* Description */}
       </Col>
       <Container>
         <div className={`transition-row ${transitioning ? "active" : ""}`}>
@@ -59,7 +60,7 @@ function CustomSection({updatePopupTitle}) {
               ></h3>
               <p>{contents[index].description}</p>
               <button
-  className="btn"
+  className="btn btn-bottom"
   style={{ backgroundColor: "#EE4B76", borderColor: "#EE4B76" , color: "#fff" }}
   data-bs-toggle="modal"
   data-bs-target="#popupForm"
@@ -67,6 +68,7 @@ function CustomSection({updatePopupTitle}) {
 >
   Get Started
 </button>
+<br />
 
             </Col>
             <Col md={6} className="image-column">

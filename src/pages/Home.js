@@ -588,8 +588,8 @@ const Home = () => {
                     {/* <BlackPosterSec /> */}
 
             <Helmet>
-                <title>Full-Service Digital Marketing Agency - Web Design Mania</title>
-                <meta name="description" content="Web Design Mania is a full-service digital marketing agency offering expert web design, SEO, branding, and development services to boost your business worldwide." />
+                <title>Professional Custom Logo Design Services - Creative Logo Design</title>
+                <meta name="description" content="Creative Logo Design in Wembley, UK, offers custom logo creation, branding, graphic design, and website development." />
                 <link rel="canonical" href="https://webdesignmania.co.uk/lp/"/>
             </Helmet>
             <HeaderSection/>

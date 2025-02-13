@@ -10,7 +10,7 @@ const TopHead = ({ updatePopupTitle }) => {
             <div className="container">
                 <div className="row">
                     <div className="top-left col-md-7">
-                        <h5>Need a Website? You Dream It – We Build It
+                        <h6>Need a Logo? Get a 100% Custom-Designed Logo Now!
                             <button
                                 title={title}
                                 className="avail-discount-btn custom-btn common-popup mb-3 mb-md-0"
@@ -19,7 +19,7 @@ const TopHead = ({ updatePopupTitle }) => {
                             >
                                 Get free consultancy
                             </button>
-                        </h5>
+                        </h6>
                     </div>
                     <div className="top-right col-md-5">
                         <ul style={{ listStyleType: 'none', marginTop: '14px', textAlign: 'center' }}>

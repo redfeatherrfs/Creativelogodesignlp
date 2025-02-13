@@ -96,7 +96,7 @@ const Lpbanner = ({ updatePopupTitle }) => {
             .then(({ success, message }) => {
                 setLoading(false)
                 if (success)
-                    navigate('/logo-design-offer/thank-you')
+                    navigate('https://creativelogodesign.co.uk/thanks.php')
                 else
                     Swal.fire('Error', message, 'error')
             })
@@ -120,7 +120,7 @@ const Lpbanner = ({ updatePopupTitle }) => {
                                 style={{ marginRight: '10px' }} 
                             /> */}
                             <h1 className="lpbanner-heading">
-                                Custom Logo Design   <br />
+                                Custom Logo Design  <br />
                                 Starts just <span className="lpbanner-price"><img className="saleprice" src={saleprice} alt="199" /></span>
                             </h1>
                         </div>

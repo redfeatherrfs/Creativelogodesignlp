@@ -192,10 +192,10 @@ const LpPage = () => {
         <>
         
             <Helmet>
-            <title>Custom Logo Design Starting £35 - Creative Logo Design</title>
+            <title>Professional Custom Logo Design Services - Creative Logo Design</title>
       <meta
         name="description"
-        content="Creative Logo Design is a UK based design agency specializing in custom logo design services. Our expert logo designers are ready to give your brand an identity."
+        content="Creative Logo Design in Wembley, UK, offers custom logo creation, branding, graphic design, and website development."
       />
       <meta name="google-site-verification" content="" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />

@@ -30,14 +30,14 @@ const NewFooter = () => {
           </Col>
           <Col md={5} className="lp-footer-right">
             <h5 className="lp-contact-title">Contact Info</h5>
-            <ul className="list-unstyled">
+            <ul className="lp-footer-contact">
               <li>
                 <FaPhoneAlt className="lp-footer-icon" />
-                <a href="tel:02045112054" target="_blank" rel="noopener noreferrer"> 0204-511-2054</a>
+                <a href="tel:02045112054">0204-511-2054</a>
               </li>
               <li>
                 <FaEnvelope className="lp-footer-icon" />
-                <a href="mailto:support@creativelogodesign.co.uk" target="_blank" rel="noopener noreferrer">
+                <a href="mailto:support@creativelogodesign.co.uk">
                   support@creativelogodesign.co.uk
                 </a>
               </li>
@@ -48,6 +48,7 @@ const NewFooter = () => {
                 </a>
               </li>
             </ul>
+
           </Col>
         </Row>
 
@@ -56,10 +57,16 @@ const NewFooter = () => {
           <Col md={6}>
             <p className="mb-0">©Copyright 2025, <strong>CreativeLogoDesign.</strong></p>
           </Col>
-          <Col md={6} className="text-md-end">
-            <a href="/logo-design-offer/terms" className="lp-footer-link">Terms & Conditions</a> | 
-            <a href="/logo-design-offer/privacy" className="lp-footer-link"> Privacy Policy</a>
+          <Col md={6} className="text-md-end text-center lp-footer-links">
+            <a href="https://creativelogodesign.co.uk/privacy-policy.html" target="_blank" className="lp-footer-link">
+              Terms & Conditions
+            </a> 
+            <span className="lp-footer-separator"> | </span> 
+            <a href="https://creativelogodesign.co.uk/terms-and-conditions.html" target="_blank" className="lp-footer-link">
+              Privacy Policy
+            </a>
           </Col>
+
         </Row>
       </Container>
     </footer>

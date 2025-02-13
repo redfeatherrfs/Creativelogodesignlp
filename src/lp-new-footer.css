@@ -78,12 +78,30 @@
 
 /* ================= MOBILE RESPONSIVE ================= */
 @media (max-width: 768px) {
+
+  /* For extra small screens */
+  .lp-footer-links {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .lp-footer-separator {
+    display: none; /* Hide separator on small screens */
+  }
+
+  .lp-footer-link {
+    padding: 5px 0;
+  }
+
+
+  
     .lp-footer-logo {
         width: 120px; /* Reduce logo size */
     }
 
     .lp-footer-text, .lp-footer-right {
-        text-align: center; /* Center align text */
+        text-align: left; /* Center align text */
     }
 
     .lp-footer-right ul {
@@ -92,8 +110,8 @@
 
     .lp-footer-right ul li {
         display: flex;
-        justify-content: center;
-        align-items: center;
+        justify-content: left;
+        align-items: left;
     }
 
     .lp-footer-right a {
