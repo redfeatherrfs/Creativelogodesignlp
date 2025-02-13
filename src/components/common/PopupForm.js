@@ -91,7 +91,7 @@ const PopupForm = ({ title }) => {
                 document.querySelector('button[data-bs-dismiss]').click()
                 setLoading(false)
                 if (success)
-                    navigate('/lp/thank-you')
+                    navigate('/logo-design-offer/thank-you')
                 else
                     Swal.fire('Error', message, 'error')
             })

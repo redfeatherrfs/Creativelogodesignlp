@@ -90,7 +90,7 @@ const ContactForm = () => {
             .then(({ success, message }) => {
                 setLoading(false)
                 if (success)
-                    navigate('/lp/thank-you')
+                    navigate('/logo-design-offer/thank-you')
                 else
                     Swal.fire('Error', message, 'error')
             })
