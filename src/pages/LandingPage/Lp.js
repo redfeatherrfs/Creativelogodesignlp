@@ -65,7 +65,7 @@ import NewFooter from "../../components/LandingPage/Lpnewfooter"
 const heading = {
     title: (
         <>
-           Premium Design Services for Your Business
+            Premium Design Services for Your Business
         </>
     ),
     // highlight:"Animation Video",
@@ -127,7 +127,7 @@ const steps = [
         title: "SEO & Digital Marketing",
         description: "Boost your online presence with our SEO optimization and digital marketing strategies to drive targeted traffic and increase visibility."
     },
- 
+
 ];
 
 
@@ -188,41 +188,41 @@ const LpPage = () => {
     const handleTitleChange = newTitle => setTitle(newTitle)
 
     return (
-        
+
         <>
-        
+
             <Helmet>
-            <title>Professional Custom Logo Design Services - Creative Logo Design</title>
-      <meta
-        name="description"
-        content="Creative Logo Design in Wembley, UK, offers custom logo creation, branding, graphic design, and website development."
-      />
-      <meta name="google-site-verification" content="" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <meta property="og:site_name" content="Creative Logo Design" />
-      <meta
-        property="og:title"
-        content="Custom Logo Design Company in UK | Creative Logo Design"
-      />
-      <meta property="og:type" content="article" />
+                <title>Professional Bespoke Logo Design Services - Creative Logo Design</title>
+                <meta
+                    name="description"
+                    content="Creative Logo Design in Wembley, UK, offers custom logo creation, branding, graphic design, and website development."
+                />
+                <meta name="google-site-verification" content="" />
+                <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                <meta property="og:site_name" content="Creative Logo Design" />
+                <meta
+                    property="og:title"
+                    content="Custom Logo Design Company in UK | Creative Logo Design"
+                />
+                <meta property="og:type" content="article" />
             </Helmet>
 
-          
+
             <TopHead updatePopupTitle={handleTitleChange} />
             <Lpbanner updatePopupTitle={handleTitleChange} />
             <LanguageLogos />
             <LpPricingSection updatePopupTitle={handleTitleChange} />
             <WhyChooseService
                 heading={heading}
-                 description={description}
+                description={description}
                 steps={steps}
             />
 
-<div>
-<LpLogoSlider 
-heading="As Featured In" 
-logos={logosData} 
-/>
+            <div>
+                <LpLogoSlider
+                    heading="As Featured In"
+                    logos={logosData}
+                />
 
 
                 {/* <LpImgSec
@@ -230,16 +230,16 @@ logos={logosData}
                     images={imagesData}
                 /> */}
             </div>
-           
 
-       <AllInOne updatePopupTitle={handleTitleChange} />
 
-            <CustomSection updatePopupTitle={handleTitleChange}/>
+            <AllInOne updatePopupTitle={handleTitleChange} />
+
+            <CustomSection updatePopupTitle={handleTitleChange} />
             {/* <LeftImageSec/> */}
-            
-            <LpLogoSlider 
-             heading="Award Winning Logo Design Company" 
-            logos={logosData2} />
+
+            <LpLogoSlider
+                heading="Award Winning Logo Design Company"
+                logos={logosData2} />
             <LpCtaSec2 />
 
             <TestimonialSection updatePopupTitle={handleTitleChange} />
@@ -247,7 +247,7 @@ logos={logosData}
             <LpContactSec />
             {/* <LpFooterSec /> */}
             <PopupForm title={title} />
-            <NewFooter/>
+            <NewFooter />
         </>
     )
 }
