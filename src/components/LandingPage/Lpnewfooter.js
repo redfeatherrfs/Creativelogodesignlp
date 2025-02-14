@@ -43,7 +43,7 @@ const NewFooter = () => {
               </li>
               <li>
                 <FaMapMarkerAlt className="lp-footer-icon" />
-                <a href="https://goo.gl/maps/xyz" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.google.com/maps?q=Continental+House,+497+Sunleigh+Road,+Wembley,+England,+HA0+4LY" target="_blank" rel="noopener noreferrer">
                   Continental House, 497 Sunleigh Road, Wembley, England, HA0 4LY
                 </a>
               </li>
