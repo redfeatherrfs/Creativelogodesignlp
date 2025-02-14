@@ -120,8 +120,8 @@ const Lpbanner = ({ updatePopupTitle }) => {
                                 style={{ marginRight: '10px' }} 
                             /> */}
                             <h1 className="lpbanner-heading">
-                                Custom Logo Design  <br />
-                                Starts just <span className="lpbanner-price"><img className="saleprice" src={saleprice} alt="199" /></span>
+                                Bespoke Logo Design  <br />
+                                Starts from <span className="lpbanner-price"><img className="saleprice" src={saleprice} alt="199" /></span>
                             </h1>
                         </div>
 
@@ -132,9 +132,9 @@ const Lpbanner = ({ updatePopupTitle }) => {
 
                             <ul className="lpbanner-list">
                                 <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Top-Ranked Logo Design Agency in the UK</li>
-                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Recognised for Award-Winning Designers</li>
+                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Recognised for Award-Winning Logo Designers</li>
                                 <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Enjoy Unlimited Revisions to Perfect Your Logo</li>
-                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Bespoke Design Solutions to Meet Your Unique Needs</li>
+                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Custom Logo Design Solutions for Every Industry</li>
                             </ul>
 
                             <div className="lpbanner-buttons">

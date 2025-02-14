@@ -5,14 +5,14 @@ import { Navigation, Autoplay } from 'swiper/modules';
 import 'swiper/css';
 import '../../LandingPage.css';
 
-const LpLogoSlider = ({ logos }) => {
+const LpLogoSlider = ({ logos, heading }) => { 
     return (
         <section className="lp-logo-slider mb-4">
             <div className="container-fluid position-relative">
                 {/* Heading */}
                 <div className="row text-center mb-4">
                     <div className="col-12">
-                        <h2>As Featured In</h2>
+                <h2>{heading}</h2>
                     </div>
                 </div>
 

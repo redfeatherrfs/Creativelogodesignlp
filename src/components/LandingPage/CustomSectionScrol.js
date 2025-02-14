@@ -44,10 +44,10 @@ function CustomSection({updatePopupTitle}) {
 
   return (
     <section className="custom-section" id="scroll-section">
-      <Col md={12} className="main-heading-col">
-        <h2 className="main-heading">Our Work Speaks</h2> {/* Updated to h2 */}
-        <p className="main-description text-center"> Our cutting-edge logo design services foster success across diverse industries, 
-          creating impactful and memorable <br />brand identities. A selection of outstanding brands and organizations we've had the privilege of working with recently.</p> {/* Description */}
+      <Col md={12} className="container main-heading-col">
+        <h2 className="main-heading ps-3">Our Work Speaks</h2> {/* Updated to h2 */}
+        <p className="main-description  px-3"> Our cutting-edge logo design services foster success across diverse industries, 
+          creating impactful and memorable brand identities. A selection of outstanding brands and organizations we've had the privilege of working with recently.</p> {/* Description */}
       </Col>
       <Container>
         <div className={`transition-row ${transitioning ? "active" : ""}`}>

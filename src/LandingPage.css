@@ -81,7 +81,7 @@
     /* background: darkblue; */
     background-size: cover;
     background-position: center;
-    padding: 50px 0;
+    padding: 20px 0;
 }
 
 .lpbanner-logo {
@@ -967,7 +967,7 @@ textarea.lpbanner-input.lpbanner-textarea {
     .lpbanner-logo {
         width: 176px;
         height: auto;
-        margin-bottom: 30px;
+        margin-bottom: 5px;
     }
 
     .lpicon-image {
@@ -1012,7 +1012,7 @@ textarea.lpbanner-input.lpbanner-textarea {
         background: #75318F;
         background-size: cover;
         background-position: center;
-        padding: 50px 0;
+        padding: 20px 0;
         /* height: 800px; */
         text-align: -webkit-center;
     }

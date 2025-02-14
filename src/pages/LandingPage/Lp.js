@@ -219,7 +219,10 @@ const LpPage = () => {
             />
 
 <div>
-<LpLogoSlider logos={logosData} />
+<LpLogoSlider 
+heading="As Featured In" 
+logos={logosData} 
+/>
 
 
                 {/* <LpImgSec
@@ -234,7 +237,9 @@ const LpPage = () => {
             <CustomSection updatePopupTitle={handleTitleChange}/>
             {/* <LeftImageSec/> */}
             
-            <LpLogoSlider logos={logosData2} />
+            <LpLogoSlider 
+             heading="Award Winning Logo Design Company" 
+            logos={logosData2} />
             <LpCtaSec2 />
 
             <TestimonialSection updatePopupTitle={handleTitleChange} />
