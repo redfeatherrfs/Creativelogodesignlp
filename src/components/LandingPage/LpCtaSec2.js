@@ -3,7 +3,8 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import '../../LandingPage.css';
 import lpcta2 from "../../images/Group 1000009907.png"; // Ensure this path is correct
 
-const LpCtaSec2 = () => {
+const LpCtaSec2 = ({ updatePopupTitle }) => {
+
     console.log(lpcta2); // Debugging line to check if the path is correct
 
     return (
@@ -19,9 +20,13 @@ const LpCtaSec2 = () => {
     
                 {/* <!-- Column 2: Button --> */}
                 <div class="col-md-4 text-center">
-                    <a target="_blank" href="https://wa.me/+447380107663">
-                        <button class="cta2-button"><span>Get Free Consultancy form</span></button>
-                    </a>
+                   
+                        {/* <button title={title} class="cta2-button"  data-bs-toggle="modal" data-bs-target="#popupForm"
+                                onClick={() => updatePopupTitle(title)}> <span>Request a Free Quote</span></button> */}
+                    
+                    <button className="cta2-button" data-bs-toggle="modal" data-bs-target="#popupForm" onClick={() => updatePopupTitle('Get Free Consultancy')}>
+                    <span>  Request a Free Quote</span>
+                                </button>
                 </div>
             </div>
         </div>

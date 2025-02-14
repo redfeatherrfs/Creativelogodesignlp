@@ -240,7 +240,8 @@ const LpPage = () => {
             <LpLogoSlider
                 heading="Award Winning Logo Design Company"
                 logos={logosData2} />
-            <LpCtaSec2 />
+                
+            <LpCtaSec2 updatePopupTitle={handleTitleChange}/>
 
             <TestimonialSection updatePopupTitle={handleTitleChange} />
             <ContactForm />
