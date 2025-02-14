@@ -58,11 +58,11 @@ const NewFooter = () => {
             <p className="mb-0">©Copyright 2025, <strong>CreativeLogoDesign.</strong></p>
           </Col>
           <Col md={6} className="text-md-end text-center lp-footer-links">
-            <a href="https://creativelogodesign.co.uk/privacy-policy.html" target="_blank" className="lp-footer-link">
+            <a href="https://creativelogodesign.co.uk/terms-and-conditions.html" target="_blank" className="lp-footer-link">
               Terms & Conditions
             </a> 
             <span className="lp-footer-separator"> | </span> 
-            <a href="https://creativelogodesign.co.uk/terms-and-conditions.html" target="_blank" className="lp-footer-link">
+            <a href="https://creativelogodesign.co.uk/privacy-policy.html" target="_blank" className="lp-footer-link">
               Privacy Policy
             </a>
           </Col>
