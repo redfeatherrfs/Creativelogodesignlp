@@ -1,6 +1,6 @@
 .top-head {
     color: white;
-    background: #75318F;
+    background: #2F111B;
     padding: 5px 0;
 }
 
@@ -119,7 +119,7 @@
 img.saleprice {
     width: 130px;
     margin-top: -42px;
-    mix-blend-mode: color-dodge;
+    xxxmix-blend-mode: color-dodge;
     animation: blinker 1s linear infinite;
 }
 
@@ -793,7 +793,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 
 
     .top-head {
-        background: #75318F;
+        background: #2F111B;
         padding: 5px 0;
         font-size: 10px;
     }
@@ -904,7 +904,7 @@ textarea.lpbanner-input.lpbanner-textarea {
     }
 
     .top-head {
-        background: #75318F;
+        background: #2F111B;
         padding: 5px 0;
         font-size: 12px;
     }
@@ -951,7 +951,7 @@ textarea.lpbanner-input.lpbanner-textarea {
     img.saleprice {
         width: 103px;
         margin-top: -18px;
-        mix-blend-mode: color-dodge;
+        xxxmix-blend-mode: color-dodge;
     }
     .lpthirdsection h2 {
         font-size: 1.8rem;

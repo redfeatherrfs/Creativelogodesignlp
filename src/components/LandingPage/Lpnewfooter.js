@@ -68,6 +68,15 @@ const NewFooter = () => {
           </Col>
 
         </Row>
+
+
+        <Row className="lp-footer-disclaimer mt-3">
+  <Col>
+  <p className="mb-0"  style={{ fontSize: "10px" }}>  
+      <strong>Disclaimer:</strong> The logo, name, and graphic representation of Creative Logo Design, along with its products and services, are trademarks of Creative Logo Design. All other company names, trademarks, and logos mentioned on this website belong to their respective owners. These references do not imply endorsement, sponsorship, or recommendation by Creative Logo Design, nor do they suggest that Creative Logo Design is endorsed, sponsored, or recommended by the respective trademark owners.
+    </p>
+  </Col>
+</Row>
       </Container>
     </footer>
   );

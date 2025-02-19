@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import webdesignlogo from '../../images/creativelogo.svg';
-import bgimg from '../../images/creativebanner.webp';
-import saleprice from '../../images/pricebanner.svg';
+import bgimg from '../../images/banner.webp';
+import saleprice from '../../images/price.webp';
 import formbg from '../../images/formbglp.png';
 import formbg2 from '../../images/formbglp2.png';
 import bracket from '../../images/bracket.png';
