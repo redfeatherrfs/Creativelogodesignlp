@@ -138,7 +138,7 @@ const Lpbanner = ({ updatePopupTitle }) => {
                             </ul>
 
                             <div className="lpbanner-buttons">
-                                <button className="btn btn-dark lpbanner-btn" data-bs-toggle="modal" data-bs-target="#popupForm" onClick={() => updatePopupTitle('Basic Logo Package - £35')}>
+                                <button className="btn btn-dark lpbanner-btn" data-bs-toggle="modal" data-bs-target="#popupForm" onClick={() => updatePopupTitle('Basic Logo Package - £19')}>
                                     Get Started
                                 </button>
                                 <a className="btn btn-outline-light lpbanner-btn" href="#pricing-section">
