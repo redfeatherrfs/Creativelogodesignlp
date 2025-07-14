@@ -10,7 +10,7 @@ const LpPricingSection = ({ updatePopupTitle }) => {
                 {
                     title: "Basic Logo Package",
                     subtitle: "Best Value for Money Guaranteed!",
-                    price: "£35",
+                    price: "£19",
                     originalPrice: "£117",
                     features: [
                         "2 Logo Design Concepts",
