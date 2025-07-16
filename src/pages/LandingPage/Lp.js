@@ -244,7 +244,7 @@ const LpPage = () => {
             <LpCtaSec2 updatePopupTitle={handleTitleChange}/>
 
             <TestimonialSection updatePopupTitle={handleTitleChange} />
-            <ContactForm />
+            {/* <ContactForm /> */}
             <LpContactSec />
             {/* <LpFooterSec /> */}
             <PopupForm title={title} />

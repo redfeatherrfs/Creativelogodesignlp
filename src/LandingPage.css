@@ -1,6 +1,7 @@
 .top-head {
     color: white;
-    background: #2F111B;
+    /* background: #2F111B; */
+    background: linear-gradient(to right, #AB419E, #EE4B76);
     padding: 5px 0;
 }
 
