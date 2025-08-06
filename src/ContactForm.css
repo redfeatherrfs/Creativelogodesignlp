@@ -50,8 +50,16 @@ section.ebook-contact-form.container
       .form-control {
         font-weight: 400;
         /* line-height: 2.5; */
-        border: 1px solid #f7b09d;
+        border: 1px solid #BFBFBF;
+        padding: 13px .75rem;
+        /* margin-bottom: 30px; */
     }
+
+    .form-control::placeholder {
+      color: #BBBBBB;
+      opacity: 1; /* Ensure full visibility */
+  }
+  
       /* .ebook-contact-form .btn-submit {
           background: linear-gradient(90deg, #F36A3F, #DE5A3E);
           border: none;
@@ -140,16 +148,16 @@ section.ebook-contact-form.container
   }
   
   .btn-submit {
-    background-color: #ED5E39;
+    background-color: #EE4B76;
     color: white !important;
-    padding: 10px 20px;
+    padding: 10px 85px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
   }
   
   .btn-submit:hover {
-    background-color: #ED5E39;
+    background-color: #f03365;
   }
   
   

@@ -1,13 +1,14 @@
 import React, { useState } from "react";
-import webdesignlogo from '../../images/webdesignlogo.svg';
-import bgimg from '../../images/lpbgfinal.png';
-import saleprice from '../../images/saleprice.png';
+import webdesignlogo from '../../images/creativelogo.svg';
+import bgimg from '../../images/hero-bg.webp';
+import saleprice from '../../images/price.webp';
 import formbg from '../../images/formbglp.png';
 import formbg2 from '../../images/formbglp2.png';
 import bracket from '../../images/bracket.png';
 import trustpilot from '../../images/trustpilotfinal.png';
 import clutch from '../../images/clutchicon.png';
 import barkicon from '../../images/barkicon.png';
+import { FaCheckCircle } from "react-icons/fa";
 
 import '../../LandingPage.css';
 import { useNavigate } from "react-router-dom";
@@ -87,7 +88,7 @@ const Lpbanner = ({ updatePopupTitle }) => {
 
         setLoading(true)
 
-        await fetch(/*'http://localhost:9090'*//*"https://webdesignmania.co.uk/php/index.php"*/"https://webdesignmania.co.uk/lp/php_mailer/index.php", {
+        await fetch("https://creativelogodesign.co.uk/logo-design-offer/php_mailer/index.php", {
             method: 'POST',
             body: JSON.stringify(formData)
         })
@@ -95,7 +96,7 @@ const Lpbanner = ({ updatePopupTitle }) => {
             .then(({ success, message }) => {
                 setLoading(false)
                 if (success)
-                    navigate('/lp/thank-you')
+                    window.location.href = "/thanks.php";
                 else
                     Swal.fire('Error', message, 'error')
             })
@@ -119,20 +120,34 @@ const Lpbanner = ({ updatePopupTitle }) => {
                                 style={{ marginRight: '10px' }} 
                             /> */}
                             <h1 className="lpbanner-heading">
-                                Web Design <br />
+                                Bespoke Logo Design  <br />
                                 Starts from <span className="lpbanner-price"><img className="saleprice" src={saleprice} alt="199" /></span>
                             </h1>
                         </div>
 
                         <div className="lp-banner-margin">
-                            <p className="lpbanner-text">Web Design Mania is your ultimate toolkit for visionary web development, packed with advanced features to supercharge your digital journey. </p>
+                            <p className="lpbanner-text">
+                                Creative Logo Design specialises in crafting unique, professional logos that capture your brand's essence and leave a lasting impression.
+                            </p>
+
+                            <ul className="lpbanner-list">
+                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Top-Ranked Logo Design Agency in the UK</li>
+                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Recognised for Award-Winning Logo Designers</li>
+                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Enjoy Unlimited Revisions to Perfect Your Logo</li>
+                                <li><FaCheckCircle style={{ color: "#E94E78", marginRight: "8px" }} /> Custom Logo Design Solutions for Every Industry</li>
+                            </ul>
+
                             <div className="lpbanner-buttons">
-                                <button className="btn btn-dark lpbanner-btn" data-bs-toggle="modal" data-bs-target="#popupForm" onClick={() => updatePopupTitle('Website Starter Package - £199')}>Get Started</button>
-                                <a className="btn btn-outline-light lpbanner-btn" href="#pricing-section" >View Pricing</a>
+                                <button className="btn btn-dark lpbanner-btn" data-bs-toggle="modal" data-bs-target="#popupForm" onClick={() => updatePopupTitle('Basic Logo Package - £19')}>
+                                    Get Started
+                                </button>
+                                <a className="btn btn-outline-light lpbanner-btn" href="#pricing-section">
+                                    View Pricing
+                                </a>
                             </div>
                             <div className="lpbanner-badges">
                                 {/* <img src={clutch} alt="Clutch" /> */}
-                                <a target="_blank" href="https://www.trustpilot.com/review/webdesignmania.co.uk">
+                                <a target="_blank" href="https://www.trustpilot.com/review/creativelogodesign.co.uk">
                                     <img src={trustpilot} alt="Trustpilot" />
                                 </a>
                                 {/* <img src={barkicon} alt="Bark" /> */}
@@ -143,48 +158,18 @@ const Lpbanner = ({ updatePopupTitle }) => {
                     {/* Right Column */}
                     <div className="col-md-5 lp-right-column"
                         style={{
-                            backgroundImage: `url(${formbg2})`, // Use your background image here
-                            backgroundSize: 'cover', // Cover the entire column
-                            backgroundPosition: 'center', // Center the image
-                            padding: '70px', // Add padding for spacing
-                            borderRadius: '5px', // Optional: rounded corners
-                            // height: '600px', // Ensure the height covers the content
+                            // backgroundImage: `url(${formbg2})`, 
+                            // backgroundSize: 'cover', 
+                            // backgroundPosition: 'center',
+                            padding: '50px',
+                            borderRadius: '5px',
+
                         }}
                     >
                         <div className="lpbanner-form mx-3 mx-sm-0">
-                            <h3 className="lpbanner-form-title">Get a Website Quote</h3>
-                            <p>Get response from us within 24 hours</p>
-                            {/* <form method="POST" onSubmit={handleSubmit} id="bannerForm">
-                                <input type="text" placeholder="Enter your name" name="name" value={formData.name} onChange={handleChange} className="lpbanner-input" required />
-                                <input type="tel" placeholder="Enter your number" name="phone"  pattern="^\+?\d{10,15}$" title="Phone number should be between 10 and 15 digits, with an optional '+' at the start." value={formData.phone} onChange={handleChange} className="lpbanner-input" required />
-                                <input type="email" placeholder="Enter your email" name="email" value={formData.email} onChange={handleChange} className="lpbanner-input" required />
-                                <textarea placeholder="Message" name="message" className="lpbanner-input lpbanner-textarea"  value={formData.message} onChange={handleChange} required ></textarea>
-                                <button type="submit" className="btn btn-dark lpbanner-submit-btn" disabled={loading}>
-                                    {loading ? (
-                                        <>
-                                            <span className="spinner-border spinner-border-sm me-2" aria-hidden="true"></span>
-                                            <span role="status">Submitting...</span>
-                                        </>
-                                    ) : 'Send Your Query'}
-                                </button>
-                            </form> */}
+                            <h3 className="lpbanner-form-title">Request a Logo Design Quote</h3>
+                            <p>Avail Our 70% Discount Offer for Logo Design</p>
 
-
-                            {/* <input
-  type="text"
-  placeholder="Enter your name*"
-  name="name"
-  value={formData.name}
-  onChange={handleChange}
-  className="lpbanner-input"
-  required
-  pattern="^[a-zA-Z0-9 ]{1,50}$"
-  maxLength="50"
-  title="Please enter a valid name (letters, numbers, and spaces only, up to 50 characters)."
-/>
-{formData.name && !/^[a-zA-Z0-9 ]{1,50}$/.test(formData.name) && (
-  <div className="error-message">Please enter a valid name (letters, numbers, and spaces only, up to 50 characters).</div>
-)} */}
 
                             <form method="POST" onSubmit={handleSubmit} id="bannerForm" noValidate>
 

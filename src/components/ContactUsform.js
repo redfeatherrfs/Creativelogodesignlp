@@ -97,7 +97,6 @@ const ContactUsform = () => {
                                     backgroundSize: 'cover',
                                     backgroundPosition: 'center',
                                     borderRadius: '10px',
-
                                     color: '#fff',
                                 }}
                             >
@@ -107,11 +106,11 @@ const ContactUsform = () => {
                                 <address>
                                     <FaMapMarkerAlt /> 497 Sunleigh Rd, Wembley HA0 4LY, UK<br />
                                 </address>
-                                <a href="tel:02030986461" className="contactuspg-link">
-                                    <FaPhoneAlt /> 0203 098 6461
+                                <a href="tel:02045112054" className="contactuspg-link">
+                                    <FaPhoneAlt /> 0204-511-2054
                                 </a><br />
-                                <a href="mailto:info@webdesignmania.co.uk" className="contactuspg-link">
-                                    <FaEnvelope /> info@webdesignmania.co.uk
+                                <a href="mailto:support@creativelogodesign.co.uk" className="contactuspg-link">
+                                    <FaEnvelope /> support@creativelogodesign.co.uk
                                 </a>
 
                                 {/* Social Icons */}

@@ -3,7 +3,7 @@ import React, { useState, useEffect } from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.bundle.min';
 import '../header.css';
-import header from '../images/webdesignlogo.svg';
+import header from '../images/creativelogo.svg';
 import { Link } from 'react-router-dom';
 import { FaPhone, FaComment } from 'react-icons/fa';
 
@@ -70,16 +70,16 @@ const Header = () => {
                                                       <li style={{ display: 'inline-block', marginRight: '20px' }}>
                                                           <a
                                                               className="toll_icon"
-                                                              href="tel:+02030986461"
+                                                              href="tel:+02045112054"
                                                               style={{ color: 'white', display: 'flex', alignItems: 'center' , textDecoration:'none'}}
                                                           >
                                                               <FaPhone style={{ marginRight: '8px' }} />
-                                                              0203 098 6461
+                                                              0204 511 2054
                                                           </a>
                                                       </li>
                                                       <li style={{ display: 'inline-block' }}>
                                                           <a
-                                                              href="https://wa.me/+442030986461"
+                                                              href="https://wa.me/+447380107663"
                                                               className="chat_icon chat"
                                                               style={{ color: 'white', display: 'flex', alignItems: 'center', textDecoration:'none'}}
                                                           >

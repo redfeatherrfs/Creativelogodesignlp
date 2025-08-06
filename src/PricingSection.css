@@ -26,6 +26,34 @@
     font-weight: 600;
 }
 
+.best-seller-badge {
+    background: #F14772;
+    color: white !important;
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-left: 10px;
+    position: relative;
+    top: -2px;
+    animation: blinker 1s linear infinite;
+
+}
+/* Keyframes for blinking animation */
+@keyframes blinker {
+    50% {
+      opacity: 0; /* Make the icon disappear at the halfway point */
+    }
+  }
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
 .pricing-heading-one {
     font-weight: 700;
     font-size: 54px;
@@ -71,8 +99,8 @@
 
 .package-header h5 {
     text-align: left;
-    color: #ED5E39;
-    font-weight: 500;
+    color: #9E1F63;
+    font-weight: 700;
 }
 
 
@@ -88,7 +116,7 @@
 }
 
 .package-btn:hover {
-    background-color: #ED5E39;
+    background-color: #9E1F63;
 }
 
 h2.price-heading.mb-4 {
@@ -107,7 +135,7 @@ h2.price-heading.mb-4 {
 
 .price h2 {
     margin-right: 10px;
-    color: rgb(0, 0, 0);
+    color: #CC417B;
     font-weight: 700;
 }
 
@@ -120,7 +148,7 @@ h2.price-heading.mb-4 {
 }
 
 .scrollable-content::-webkit-scrollbar-thumb {
-    background-color: #ED5E39;
+    background-color: #F14772;
     border-radius: 5px;
 }
 
@@ -176,4 +204,23 @@ h2.price-heading.mb-4 {
     color: white;
     padding: 7px 9px;
     font-weight: 600;
+}
+
+
+@media (max-width: 768px) {
+.best-seller-badge {
+    background: #F14772;
+    margin-top: 10px;
+    color: white !important;
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-left: 10px;
+    position: relative;
+    top: -2px;
+    animation: blinker 1slinear infinite;
+}
 }
