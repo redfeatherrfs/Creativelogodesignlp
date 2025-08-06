@@ -12,7 +12,7 @@
     margin-left: 89px;
 }
 .all-in-one-heading img {
-    width: 80px;
+    width: 108px;
     /* margin-left: 10px; */
     margin-bottom: -55px;
     margin-left: -57px;
@@ -25,7 +25,7 @@
   
   /* Service Cards */
   .service-card {
-    background-color: #EE633F;
+     background: linear-gradient(to bottom, #CE417A, #77318F);
     border-radius: 8px;
     padding: 20px;
     color: white;
@@ -58,7 +58,20 @@
   .service-list li {
     margin-bottom: 10px; /* Space between each list item */
   }
+
+  .service-list {
+    list-style: none;
+    padding: 0;
+  }
   
+  .service-list li {
+    display: grid;
+    grid-template-columns: auto 1fr; /* Icon ke liye auto width aur text ke liye full width */
+    align-items: start;
+    font-size: 16px;
+    margin-bottom: 8px;
+    gap: 10px; /* Icon aur text ke darmiyan spacing */
+  }
   
   /* Buttons */
   .action-buttons button {
@@ -79,7 +92,7 @@
   }
   
   /* Responsiveness */
-  @media (max-width: 768px) {
+  @media (max-width: 767px) {
     a.callnow {
       width: 100%;
   }
@@ -97,6 +110,14 @@
     .service-card h4 {
       font-size: 1rem;
     }
+    .all-in-one-heading img {
+      width: 108px;
+      margin-left: 10px;
+      margin-bottom: -41px;
+      margin-left: 11px;
+      mix-blend-mode: color-dodge;
+      margin-top: -56px;
+  }
   }
 
   /* @media (max-width: 400px) {

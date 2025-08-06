@@ -82,7 +82,13 @@
   margin-bottom: 50px;
 }
 
+
+ 
 @media (max-width: 767px) {
+  
+  .btn-bottom{
+    margin-bottom: 20px;
+  }
   .main-heading {
     font-size: 38px;
     

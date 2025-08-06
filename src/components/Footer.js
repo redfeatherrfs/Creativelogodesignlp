@@ -59,7 +59,7 @@ const Footer = () => {
                             <h4 className="footer-heading">Contact Us</h4>
                             <p className="mb-1 text-light">
                                 <FaPhoneAlt />
-                                <a href="tel:+02030986461" className="text-light text-decoration-none">  0203 098 6461</a>
+                                <a href="tel:+02045112054" className="text-light text-decoration-none">  0204 511 2054</a>
                             </p>
                             <p className="mb-1 text-light">
                                 <FaEnvelope />

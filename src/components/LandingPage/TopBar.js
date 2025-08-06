@@ -10,7 +10,7 @@ const TopHead = ({ updatePopupTitle }) => {
             <div className="container">
                 <div className="row">
                     <div className="top-left col-md-7">
-                        <h5>Need a Website? You Dream It – We Build It
+                        <h6>Need a Logo? Get a 100% Custom-Designed Logo Now!
                             <button
                                 title={title}
                                 className="avail-discount-btn custom-btn common-popup mb-3 mb-md-0"
@@ -19,23 +19,23 @@ const TopHead = ({ updatePopupTitle }) => {
                             >
                                 Get free consultancy
                             </button>
-                        </h5>
+                        </h6>
                     </div>
                     <div className="top-right col-md-5">
                         <ul style={{ listStyleType: 'none', marginTop: '14px', textAlign: 'center' }}>
                             <li style={{ display: 'inline-block', marginRight: '20px' }}>
                                 <a
                                     className="toll_icon"
-                                    href="tel:+02030986461"
+                                    href="tel:+02045112054"
                                     style={{ color: 'white', display: 'flex', alignItems: 'center' }}
                                 >
                                     <FaPhone style={{ marginRight: '8px' }} />
-                                    0203 098 6461
+                                    0204 511 2054
                                 </a>
                             </li>
                             <li style={{ display: 'inline-block' }}>
                                 <a
-                                    href="https://wa.me/+442030986461"
+                                    href="https://wa.me/+447380107663"
                                     className="chat_icon chat"
                                     style={{ color: 'white', display: 'flex', alignItems: 'center' }}
                                 >

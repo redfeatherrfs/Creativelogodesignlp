@@ -1,95 +1,82 @@
 // Import Swiper styles and necessary modules
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Navigation, Pagination, Autoplay } from 'swiper/modules';
-import download from '../images/download.png'; // Replace with the actual image path
-
-import 'swiper/css';
-import 'swiper/css/navigation';
-import 'swiper/css/pagination';
-import React from 'react';
+import { Pagination, Autoplay } from 'swiper/modules';
 import { FaStar } from 'react-icons/fa';
-import { SiTrustpilot } from "react-icons/si";
-
+import 'swiper/css';
+import 'swiper/css/pagination';
 import '../Testimonial.css'; // Custom styles
 
-const TestimonialSection = ({ updatePopupTitle }) => {
+const TestimonialSection = () => {
     const testimonials = [
         {
-            heading: "We couldn't be more pleased with the...",
-            quote: "We couldn't be more pleased with the app design provided by Web Design Mania. The interface is intuitive, the design is clean and modern, and the user experience has been dramatically improved. Adil and the team were professional, easy to work with, and consistently delivered on every milestone. Our app now stands out in a competitive market!",
-            name: 'R. Simmons',
-            image: download,
+            heading: "Excellent service",
+            quote: "Darian and Edward were patient with my lack of experience and guided me through all the services. They communicated clearly, and I love my logo! Will definitely return for website support. 👍",
+            name: "Becci",
         },
         {
-            heading: "Web Design Mania did an amazing job...",
-            quote: "Web Design Mania did an amazing job with our logo and stationery design. They created a cohesive and elegant brand package that perfectly aligns with our business vision. The designs were delivered quickly, and they exceeded our expectations in both creativity and quality. We've received so many compliments on our new branding!",
-            name: 'Victor Watson',
-            image: download,
+            heading: "Amazing Support, very proactive!",
+            quote: "The support was beyond exceptional—very professional and proactive. Their pricing is also very reasonable compared to the market. Extremely satisfied!",
+            name: "Gurvinder",
         },
         {
-            heading: "We chose Web Design Mania for our...",
-            quote: "We chose Web Design Mania for our eCommerce redesign, and it was the best decision we made. Their team was extremely professional, guiding us through every step of the design process. The end result is a stunning website that has improved our user engagement and boosted our online sales. The site is responsive, easy to navigate, and optimized for all devices. Web Design Mania truly understands how to create a high-converting eCommerce platform!",
-            name: 'Charles Parks',
-            image: download,
+            heading: "Brilliant Work!",
+            quote: "They made adjustments exactly how I wanted. Would definitely recommend!",
+            name: "Luke Townsend",
         },
-        // Add more testimonials with images...
+        {
+            heading: "Outstanding Service",
+            quote: "Daniel helped me with my logo, and it looks amazing. He kept me updated throughout the process. I’ll be back for a banner soon!",
+            name: "Akaash Ashiq",
+        },
+        {
+            heading: "Exceptional Creativity!",
+            quote: "Absolutely loved working with this team. They understood my vision and turned it into a beautiful design. The attention to detail was impressive!",
+            name: "Michael Lee",
+        },
+        {
+            heading: "Great Communication & Quality",
+            quote: "The team exceeded my expectations! They provided fast responses, professional work, and an outstanding final product. Would highly recommend them!",
+            name: "Sarah Thompson",
+        }
     ];
+    
 
     return (
         <section className="testimonial-section">
-            <div className="container">
-                <div className="row">
-                    {/* Heading and Text */}
-                    <div className="col-12 text-center">
-                        <h2>Voices of Satisfaction</h2>
-                        <p>See what our clients say about their experiences and the success we’ve<br/> achieved together, inspiring us to deliver excellence every day.</p>
-                    </div>
-                </div>
+            <div className="container text-center">
+                <h2 className="price-heading mb-4">Voices Of Satisfaction</h2>
+                <p className="testimonial-subtitle">
+                    Discover what our clients are saying about their experiences and the successes we've achieved together, motivating us to deliver excellence with every project.
+                </p>
 
-                <div className="row py-4">
-                    {/* Swiper Testimonials */}
+                <div className="testimonial-wrapper">
                     <Swiper
                         spaceBetween={30}
                         loop={true}
-                        pagination={{ clickable: true }} // Enable pagination with dots
-                        modules={[Navigation, Pagination, Autoplay]} // Use Pagination module
-                        autoplay={{ delay: 2500, disableOnInteraction: false }} // Autoplay
+                        pagination={{ clickable: true, el: ".testimonial-pagination" }}
+                        modules={[Pagination, Autoplay]}
+                        autoplay={{ delay: 3000, disableOnInteraction: false }}
                         breakpoints={{
-                            320: { slidesPerView: 1 },   // Mobile view: 1 slide
-                            768: { slidesPerView: 2 },   // Tablet view: 2 slides
-                            1024: { slidesPerView: 2 },  // Laptop and desktop: 3 slides
+                            320: { slidesPerView: 1 },
+                            768: { slidesPerView: 2 },
                         }}
                     >
                         {testimonials.map((testimonial, index) => (
                             <SwiperSlide key={index}>
-                                <div className="testimonial-card p-4">
-                                    <div className="d-flex align-items-center mb-3">
-                                        {/* Image */}
-                                        {/* <img src={testimonial.image} alt={testimonial.name} className="testimonial-image rounded-circle me-3" /> */}
-                                        <div className="testimonial-image rounded-circle me-3 d-flex justify-content-center align-items-center" style={{ width: '50px', height: '50px', backgroundColor: '#ccc' }}>
-  <span className="text-white" style={{ fontSize: '1rem' }}>{testimonial.name.charAt(0)}</span>
-</div>
-
-                                        {/* Name and Position */}
-                                        <div>
-                                            <h5 className="name">{testimonial.name}</h5>
-                                            {testimonial.position && <p className="position">{testimonial.position}</p>}
-                                        </div>
+                                <div className="testimonial-card">
+                                    <div className="stars">
+                                        {[...Array(5)].map((_, i) => <FaStar key={i} color="#00B67A" />)}
                                     </div>
-                                    {/* Stars */}
-                                    <div className="stars mb-3 ">
-                                        {[...Array(5)].map((_, i) => (
-                                            // <FaStar key={i} color="#FFBB01" />
-                                            <SiTrustpilot key={i} color="#00B67A"  />
-                                        ))}
-                                    </div>
-                                    {/* Dynamic Heading and Quote */}
-                                    <h4 className="testimonial-heading mb-3">{testimonial.heading}</h4>
-                                    <p className="quote ">{testimonial.quote}</p>
+                                    <h4 className="testimonial-heading">{testimonial.heading}</h4>
+                                    <p className="testimonial-quote">{testimonial.quote}</p>
+                                    <p className="testimonial-name">{testimonial.name}</p>
                                 </div>
                             </SwiperSlide>
                         ))}
                     </Swiper>
+
+                    {/* Pagination Dots - Placed in a Separate Row Below */}
+                    <div className="testimonial-pagination"></div>
                 </div>
             </div>
         </section>
@@ -97,4 +84,3 @@ const TestimonialSection = ({ updatePopupTitle }) => {
 };
 
 export default TestimonialSection;
-

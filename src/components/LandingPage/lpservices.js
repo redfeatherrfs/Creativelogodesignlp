@@ -10,7 +10,7 @@ const WhyChooseService = ({
 <section
   id="choose-service-section" className="py-5"
   
-  style={{ backgroundColor: "#EE633F" }}
+  style={{  background: "linear-gradient(to bottom, #CE417A, #77318F)" }}
 >
 
 
@@ -67,8 +67,8 @@ const WhyChooseService = ({
 
 <div className="container">
   <div className="button-container">
-      <a href="tel:+02030986461" className="whychoose-live"> <button className="letsdiscuss">Let’s Discuss Your Project</button></a>
-      <a href="https://wa.me/+442030986461" className="whychoose-live"><button className="live-chat">Live Chat</button></a>
+      <a href="tel:+02045112054" className="whychoose-live"> <button className="letsdiscuss">Let’s Discuss Your Project</button></a>
+      <a href="https://wa.me/+447380107663" className="whychoose-live"><button className="live-chat">Live Chat</button></a>
     </div>
     </div>
 

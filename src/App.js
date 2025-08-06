@@ -30,6 +30,7 @@ const App = () => {
                     <Route path="/logo-design-offer/thank-you" element={<ThankYouPage />} />
                     <Route path="/logo-design-offer/privacy" element={<PrivacyPolicy />} />
                     <Route path="/logo-design-offer/terms" element={<TermsCondition />} />
+                    
 
                     {/* <Route path="/about-us" element={<About />} />
                 <Route path="/app-design" element={<AppPage />} />

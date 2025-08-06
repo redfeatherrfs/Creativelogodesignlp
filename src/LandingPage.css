@@ -1,6 +1,6 @@
 .top-head {
     color: white;
-    background: #ED5E39;
+    background: #2F111B;
     padding: 5px 0;
 }
 
@@ -22,6 +22,21 @@
 }
 
 
+.lpbanner-list {
+    list-style: none;
+    padding: 0;
+    color: white;
+  }
+  
+  .lpbanner-list li {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  
+
+
 /* Keyframes for blinking animation */
 @keyframes blinker {
     50% {
@@ -30,9 +45,9 @@
   }
 
 .top-left .avail-discount-btn {
-    background: #ffffff;
+    background: #FFBA00;
     padding: 5px 20px;
-    color: #ED5E39;
+    color: #75318F;
     font-weight: bold;
     border-radius: 2px;
     font-size: 15px;
@@ -66,13 +81,13 @@
     /* background: darkblue; */
     background-size: cover;
     background-position: center;
-    padding: 50px 0;
+    padding: 20px 0;
 }
 
 .lpbanner-logo {
-    width: 40%;
+    width: 30%;
     height: auto;
-    margin-bottom: 40px;
+    /* margin-bottom: 40px; */
 }
 
 .lpbanner-heading {
@@ -104,7 +119,7 @@
 img.saleprice {
     width: 130px;
     margin-top: -42px;
-    mix-blend-mode: color-dodge;
+    xxxmix-blend-mode: color-dodge;
     animation: blinker 1s linear infinite;
 }
 
@@ -127,7 +142,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 
 .lpbanner-btn.btn-dark {
     color: #fff;
-    background-color: #ED5E39;
+    background: #EE4B76;
 }
 
 .lpbanner-btn.btn-outline-light:hover {
@@ -136,7 +151,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 }
 
 .lpbanner-submit-btn:hover {
-    background-color: #ED5E39;
+    background-color: #ff2d65;
     /* Lighter blue color on hover */
     color: #ffffff;
     /* Keep text color white on hover */
@@ -151,7 +166,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 
 
 .lpbanner-form {
-    background: rgb(255 255 255 / 61%);
+    background: rgb(255 255 255 / 87%);
     padding: 30px;
     border-radius: 10px;
     backdrop-filter: blur(10px);
@@ -193,7 +208,7 @@ textarea.lpbanner-input.lpbanner-textarea {
     width: 100%;
     padding: 10px;
     border-radius: 5px;
-    background-color: #ED5E38;
+    background-color: #EE4B76;
     border-style: none;
 }
 
@@ -242,7 +257,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 .languagelogos {
     overflow: hidden;
     padding: 20px 0;
-    background: #ffffff;
+    /* background: #ffffff; */
     white-space: nowrap;
     position: relative;
 }
@@ -490,7 +505,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 }
 
 .logo-image {
-    max-width: 50%;
+    max-width: 70%;
     height: auto;  /* Set a fixed height for logos */
     object-fit: contain;  /* Maintain aspect ratio while filling the height */
 }
@@ -571,7 +586,8 @@ textarea.lpbanner-input.lpbanner-textarea {
     position: relative; /* Ensures content is positioned above the background */
     background-size: cover; /* Ensures the image covers the whole area */
     background-position: center; /* Centers the background image */
-    background-image: url('./images/Group 1000009907.png'); /* Adjust the path */
+    /* background-image: url('./images/Group 1000009907.png');  */
+    background: linear-gradient(to bottom, #CE417A, #77318F);
 }
 
 .lp-cta-sec2 h2 {
@@ -590,20 +606,75 @@ textarea.lpbanner-input.lpbanner-textarea {
 .cta2-button {
     background-color: white;
     color: #333;
-    padding: 15px 30px;
+    padding: 15px 0px;
     border: none;
     border-radius: 5px;
     font-weight: bold;
     transition: all 0.3s ease;
-    width: 100%; /* Full width for small devices */
+    width: 100%;
     max-width: 200px;
-    margin-top: 20px; /* Added margin for spacing */
+    margin-top: 20px;
+    font-size: 14px;
+    position: relative; /* Needed for pseudo-element positioning */
+    overflow: visible; /* Ensure borders aren't clipped */
+}
+
+/* Top extending border */
+.cta2-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180%; /* Extends beyond button */
+    height: 2px;
+    background: linear-gradient(to bottom, #f0f0f0ef, #ffffffe5);
+}
+
+/* Bottom extending border */
+.cta2-button::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180%;
+    height: 2px;
+    background: linear-gradient(to bottom, #f0f0f0ef, #ffffffe5);
+}
+
+/* Left extending border */
+.cta2-button::before,
+.cta2-button::after,
+.cta2-button span::before,
+.cta2-button span::after {
+    content: '';
+    position: absolute;
+    background: linear-gradient(to bottom, #f0f0f0ef, #ffffffe5);
+}
+
+/* Left border extending */
+.cta2-button span::before {
+    width: 2px;
+    height: 200%; /* Extends above & below button */
+    left: -1px;
+    top: -46%;
+}
+
+/* Right border extending */
+.cta2-button span::after {
+    width: 2px;
+    height: 200%;
+    right: -1px;
+    top: -46%;
 }
 
 .cta2-button:hover {
     background-color: #f0f0f0;
     color: #333;
 }
+
+
 @media (max-width: 1024px) {
     .lp-cta-sec2 {
         height: auto; /* Make height auto to avoid stretching on small screens */
@@ -722,7 +793,7 @@ textarea.lpbanner-input.lpbanner-textarea {
 
 
     .top-head {
-        background: #853101;
+        background: #2F111B;
         padding: 5px 0;
         font-size: 10px;
     }
@@ -760,6 +831,16 @@ textarea.lpbanner-input.lpbanner-textarea {
 }
 
 @media only screen and (max-width: 768px) {
+
+
+     
+  .lpbanner-list li {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+  
     .lp-footer-sec {
         padding: 20px 0px 80px 0px;
         color: white;
@@ -823,7 +904,7 @@ textarea.lpbanner-input.lpbanner-textarea {
     }
 
     .top-head {
-        background: #853101;
+        background: #2F111B;
         padding: 5px 0;
         font-size: 12px;
     }
@@ -838,6 +919,29 @@ textarea.lpbanner-input.lpbanner-textarea {
         /* Medium font size on tablets */
 
     }
+    /* Top extending border */
+.cta2-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 133%; /* Extends beyond button */
+    height: 2px;
+    background: linear-gradient(to bottom, #f0f0f0ef, #ffffffe5);
+}
+
+/* Bottom extending border */
+.cta2-button::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 133%;
+    height: 2px;
+    background: linear-gradient(to bottom, #f0f0f0ef, #ffffffe5);
+}
 
     /***************** End LpLogo Slider Sections **************/
 }
@@ -847,7 +951,7 @@ textarea.lpbanner-input.lpbanner-textarea {
     img.saleprice {
         width: 103px;
         margin-top: -18px;
-        mix-blend-mode: color-dodge;
+        xxxmix-blend-mode: color-dodge;
     }
     .lpthirdsection h2 {
         font-size: 1.8rem;
@@ -861,9 +965,9 @@ textarea.lpbanner-input.lpbanner-textarea {
         /* Align items to the start */
     }
     .lpbanner-logo {
-        width: 99%;
+        width: 176px;
         height: auto;
-        margin-bottom: 30px;
+        margin-bottom: 5px;
     }
 
     .lpicon-image {
@@ -905,10 +1009,10 @@ textarea.lpbanner-input.lpbanner-textarea {
 
     .lpbanner {
 
-        background: #853101;
+        background: #75318F;
         background-size: cover;
         background-position: center;
-        padding: 50px 0;
+        padding: 20px 0;
         /* height: 800px; */
         text-align: -webkit-center;
     }

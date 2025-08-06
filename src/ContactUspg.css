@@ -105,3 +105,12 @@ textarea.form-control.contactuspg-input {
 .contactuspg-form button:hover {
   background-color: #5e35b1;
 }
+
+
+@media (max-width: 768px) {
+.contactuspg-social-icons {
+  /* margin-top: 20px; */
+  justify-content: center;
+  margin-bottom: 16px;
+}
+}
